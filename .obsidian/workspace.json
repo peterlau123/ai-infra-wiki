@@ -1,0 +1,234 @@
+{
+  "main": {
+    "id": "90ad8646a2aeaca6",
+    "type": "split",
+    "children": [
+      {
+        "id": "32851a7005381aa2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dee011c183b480db",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "21dca34c9ad8cd16",
+    "type": "split",
+    "children": [
+      {
+        "id": "1d9868cd9bfa3021",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f2402cf64232205a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "551d7024310d983f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "88764ee04aa82e36",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 289.5
+  },
+  "right": {
+    "id": "e87ea02af7ca9c60",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b90cd52a6b06560",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5313e26ff3aec77c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "ab049e2d8e85ccf0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "5cabe14ed9eff9f7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "7ae81d54f4771045",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "f5c1cf2d6282f475",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "meld-encrypt:New encrypted note": false,
+      "meld-encrypt:Lock and Close all open encrypted notes": false,
+      "meld-encrypt:Convert to or from an Encrypted note": false,
+      "meld-encrypt:Encrypt Selection": false,
+      "meld-encrypt:Decrypt at Cursor": false
+    }
+  },
+  "active": "5313e26ff3aec77c",
+  "lastOpenFiles": [
+    "_attachments/Pasted image 20260721210731.png",
+    "2026-07-29.md",
+    "未命名 1.canvas",
+    "未命名.canvas",
+    "AI-Cluster/Industry-Insights/梁文锋投资者交流会-要点.md",
+    "AI-Cluster/Papers/Models/DeepSeek-V4.md",
+    "AI-Cluster/Industry-Insights/梁文锋投资者交流会-文字稿.pdf",
+    "AI-Cluster/Industry-Insights",
+    "AI-Cluster/Papers/Models/DeepSeek-V4.pdf",
+    "AI-Cluster/Papers/Inference/Punica.md",
+    "未命名 1.base",
+    "punica_fig4_benchmark_2.png",
+    "punica_fig3_benchmark_1.png",
+    "punica_fig2_sgmv_kernel.png",
+    "punica_fig1_architecture.png",
+    "AI-Cluster/Papers/Inference/Tutti.md",
+    "AI-Cluster/Papers/Inference/punica_figures/punica_page09.png",
+    "AI-Cluster/Papers/Inference/punica_figures/punica_page08.png",
+    "AI-Cluster/Papers/Inference/punica_figures/punica_page07.png",
+    "AI-Cluster/Papers/Inference/punica_figures/punica_page06.png",
+    "AI-Cluster/Papers/Inference/punica_figures/punica_page05.png",
+    "AI-Cluster/Papers/Inference/punica_figures/punica_page04.png",
+    "AI-Cluster/Papers/Inference/punica_figures",
+    "未命名.base",
+    "AI-Cluster/AI-Cluster.md",
+    "笔记编写原则.md",
+    "context.md",
+    "Knowledge-Index.base",
+    "AIConfigurator - arXiv 2601.06288.md",
+    "开源实践/7-Zip-源码分析.md",
+    "AI-Cluster/孟博-光互连光交换演讲_20260625.mdenc",
+    "开源实践",
+    "AI-Cluster/7-Zip-源码分析.md",
+    "AI-Cluster/Optical-Interconnect/孟博-光互连光交换演讲_20260625.mdenc",
+    "Agent/Agent-Mechanisms/Subagent-Mechanism.md",
+    "Agent/Agent-Mechanisms/Agent-Teams-Mechanism.md",
+    "Agent/Agent-Mechanisms/Dynamic-Workflow-Mechanism.md",
+    "Agent/Agent-Mechanisms/MOC.md",
+    "AI-Cluster/Papers/Inference/Mooncake.md",
+    "Open Source AI Frameworks and Tools Collection.md",
+    "Agent/Agent-Frameworks-Skills.md",
+    "MemServe.md",
+    "欢迎.md",
+    "AI-Cluster/Network-Topology/CLOS-vs-zCube-Comparison.md",
+    "AI-Cluster/Network-Topology/ATOP-System.md",
+    "AI-Cluster/Papers/GPU/Hopper-Architecture.md",
+    "AI-Cluster/Papers/Communication/ZeroBubble.md",
+    "AI-Cluster/Papers/Communication/ZeRO-DeepSpeed.md"
+  ]
+}

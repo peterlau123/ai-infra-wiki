@@ -1,0 +1,46 @@
+---
+tags: [index, moc]
+---
+
+# AI Cluster
+
+AI训练集群知识库
+
+## Network Topology
+
+- [[zCube-Topology]] - SIGCOMM 2025高性价比拓扑
+- [[ATOP-System]] - 自动拓扑优化流水线
+- [[CLOS-vs-zCube-Comparison]] - 拓扑对比分析
+
+## Training
+
+- [[LLM-Training-Traffic-Patterns]]
+
+## Papers Library
+
+See [[Papers/LLM-Systems-Papers-MOC]] for full index.
+
+### Core Systems
+- [[Papers/Papers-Communication-MOC]] - ZeRO, FlashCommunication
+- [[Papers/Papers-Training-MOC]] - ZeroBubble, Context Parallel
+- [[Papers/Papers-Kernel-MOC]] - FlashAttention series
+- [[Papers/Papers-Inference-PD-MOC]] - PD Separation (DistServe, Mooncake)
+- [[Papers/Papers-Decoding-MOC]] - Speculative decoding
+
+### Models
+- [[Papers/Papers-Models-DeepSeek-MOC]] - DeepSeek V2/V3, R1
+- [[Papers/Papers-Models-Qwen-MOC]] - Qwen-VL, Omni
+
+### Performance
+- [[Papers/Papers-Benchmark-MOC]] - SLO, Goodput
+- [[Papers/Papers-Profiling-Roofline-MOC]] - Roofline analysis
+- [[Papers/Papers-GPU-Hopper-MOC]] - H100/H200
+
+### RL & Agents
+- [[Papers/Papers-RL-MOC]] - GRPO, DistFlow
+- [[Papers/Papers-Agentic-RL-MOC]] - CUDA Agent, Kernel Mafia
+
+## References
+
+- `_attachments/CLOSE.png` - CLOS拓扑图
+- `_attachments/zCube.png` - zCube拓扑图

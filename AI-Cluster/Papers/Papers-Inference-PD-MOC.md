@@ -1,0 +1,43 @@
+---
+tags: [moc, inference, pd-separation]
+created: 2026-07-04
+---
+
+# Inference PD Separation MOC
+
+Prefill-Decode 分离推理优化论文索引。
+
+## Papers
+
+### DistServe
+- [[DistServe]] - Disjoint prefill-decode distribution
+
+### Splitwise
+- [[Splitwise]] - Phase-wise resource allocation
+
+### Tutti
+- [[Tutti]] - GPU io_uring + SSD-backed KV cache
+
+### Punica
+- [[Punica]] - Multi-Tenant LoRA Serving (SGMV kernel)
+
+### Mooncake
+- [[Mooncake]] - KVCache transfer optimization
+
+### MemServe
+- [[MemServe]] - Memory-centric serving
+
+### TeriInfer
+- [[TeriInfer]] - Tiered inference architecture
+
+## Key Concepts
+
+- **Prefill Phase** - Prompt processing stage
+- **Decode Phase** - Token generation stage
+- **KVCache** - Key-value state caching
+- **Phase Separation** - Independent resource allocation
+
+## Cross-References
+
+- [[Papers-Kernel-MOC]] - Memory-efficient kernels
+- [[Papers-Benchmark-MOC]] - SLO and throughput metrics
