@@ -33,6 +33,32 @@ tags:
 - **Aggregated**（Continuous Batching）：prefill/decode 混合，rate-matching 防 decode starvation
 - **Disaggregated**：独立 GPU 池，`(x)P(y)D` rate matching 找最优组合，`R_sys = min(R_pre, R_dec)`
 
+## PerfDatabase 内部机制（论文 §4.4）
+
+**本质**：离线实测的"算子延迟查表"——真实 GPU 上跑微基准，按参数网格存算子延迟；预测时查表 + 插值 + roofline 兜底，无需再跑 GPU。按框架分别采集（TRT-LLM / vLLM / SGLang 内核实现不同，延迟各异）。
+
+**数据覆盖（5 类）**：
+
+| 类别 | 参数化维度 | 说明 |
+|------|-----------|------|
+| GEMM | (M, N, K) × 量化 (FP16/FP8/INT8/INT4) | 通用矩阵乘 |
+| Attention | context (prefill, compute-bound) / generation (decode, memory-bound) | MHA / GQA / MLA |
+| 通信 | 消息大小 × GPU 数量 | AllReduce / AllGather / AllToAll / P2P |
+| MoE | dispatch / combine 模式 | 延迟依赖 token 分布 |
+| 硬件规格 | 带宽 / 算力 / 互联带宽 | roofline 兜底用 |
+
+**采集策略（3 种）**：
+
+| 策略 | 方法 | 用途 |
+|------|------|------|
+| 穷举 profiling | 框架原生工具扫参数网格 (batch × seq_len × hidden)，~30 GPU-h / 平台-框架对 | 实测数据点 |
+| 插值 | 相邻实测点估算 | 网格中间配置 |
+| Speed-of-Light | roofline 解析模型给理论上界 | 未实测算子兜底 |
+
+**MoE 幂律修正（§4.4.1）**：MoE 算子延迟强烈依赖 token 分布——Qwen3-235B 实测 ~70% 计算由 20% expert 承担。用逆变换采样从幂律分布（α≈1.2）生成 expert load 权重，模拟生产偏斜分布后测 dispatch/combine。
+
+**为什么有效**：算子延迟可复用——同一内核（M,N,K + 量化相同）延迟近似，**测一次所有模型通用**；端到端由 iteration-level modeling 将算子查表延迟按框架调度逻辑拼装出 TTFT/TPOT。
+
 ## 关键数据
 
 **预测精度（MAPE）**
