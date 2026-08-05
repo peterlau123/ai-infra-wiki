@@ -140,3 +140,4 @@ created: 2026-07-07
 - [[PPT Master Templates Guide]]
 - [[Browser Automation Workflows]]
 - [[Agent Skills Development Guide]]
+- [[Agent-Mechanisms/Pi-to-Pi-Mechanism]] - Pi agent 对等通信机制（coms / coms-net）
