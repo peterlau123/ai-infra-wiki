@@ -58,6 +58,16 @@ created: 2026-07-07
 
 ---
 
+## 跨框架机制：Hermes Kanban
+
+| 机制 | 核心 | 文件 | 分析基础 |
+|------|------|------|----------|
+| 📋 **Hermes Kanban** | SQLite 看板 + LLM 任务分解 + Swarm 协作 | [[Hermes-Kanban-Mechanism]] | NousResearch/hermes-agent main `fa83af3f9` |
+
+> Hermes Kanban 与 Claude Code 的 Agent 机制思路不同：Claude Code 用原生 SDK 类型定义驱动（编译二进制），Hermes 用 Python 实现 + SQLite 状态机驱动。两者都实现了"Agent 编排 + 确定性执行"的分层，但 Hermes 的看板模型天然支持持久化、断点恢复和多 Profile 协作。
+
+---
+
 ## Cross-References
 
 - [[../../AI-Cluster/Papers/Papers-Agentic-RL-MOC|Agent RL Papers]]
