@@ -19,6 +19,12 @@ created: 2026-07-07
 | 🏭 **Dynamic Workflow (Ultracode)** | `Workflow` tool, DSL | [[Dynamic-Workflow-Mechanism]] | v2.1.154 |
 | 👥 **Agent Teams** | `Agent(name)`, implicit team | [[Agent-Teams-Mechanism]] | v2.1.32 (research preview) |
 
+## 📚 相关论文笔记（外部机制研究）
+
+| 论文 | 核心思想 | 对照机制 |
+|------|----------|----------|
+| 🗺️ [Blueprint First, Model Second (arXiv 2508.02721)](Blueprint-First-Source-Code-Agent.md) | 工作流逻辑写成源代码蓝图，LLM 只在有界节点被调用 | 对照 Ultracode：同为代码 DSL 编排，但 SCA 蓝图是专家预编写、LLM 永不决策路径 |
+
 ---
 
 ## Architecture Overview
