@@ -18,6 +18,7 @@ created: 2026-07-07
 | 🧩 **Subagent** | `Agent` tool, `SendMessage` | [[Subagent-Mechanism]] | 早期内置 |
 | 🏭 **Dynamic Workflow (Ultracode)** | `Workflow` tool, DSL | [[Dynamic-Workflow-Mechanism]] | v2.1.154 |
 | 👥 **Agent Teams** | `Agent(name)`, implicit team | [[Agent-Teams-Mechanism]] | v2.1.32 (research preview) |
+| 🧬 **Skill 自动发现/演化** | Voyager/EXIF/EvoSkill/CoEvoSkills | [[Agent-Skill-Discovery-Papers]] | 论文综述 |
 
 ---
 
