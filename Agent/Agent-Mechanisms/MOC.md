@@ -18,6 +18,16 @@ created: 2026-07-07
 | 🧩 **Subagent** | `Agent` tool, `SendMessage` | [[Subagent-Mechanism]] | 早期内置 |
 | 🏭 **Dynamic Workflow (Ultracode)** | `Workflow` tool, DSL | [[Dynamic-Workflow-Mechanism]] | v2.1.154 |
 | 👥 **Agent Teams** | `Agent(name)`, implicit team | [[Agent-Teams-Mechanism]] | v2.1.32 (research preview) |
+| 🧬 **Skill 自动发现/演化** | Voyager/EXIF/EvoSkill/CoEvoSkills | [[Agent-Skill-Discovery-Papers]] | 论文综述 |
+| 🔄 **时空可组合性（Cordis）** | revertible effects + reactive coeffects | [[Cordis-Spatiotemporal-Composability]] | 北大+DeepSeek 论文 |
+
+---
+
+## 📚 相关论文笔记（外部机制研究）
+
+| 论文 | 核心思想 | 对照机制 |
+|------|----------|----------|
+| [A Survey on Agent Workflow](Agent-Workflow-Survey.md) | Agent Workflow 三层架构、五种工作流模式、四类优化策略、内外双维安全、标准化缺失 | [[Dynamic-Workflow-Mechanism]]（预定义脚本范式 vs 动态规划范式） |
 
 ---
 
