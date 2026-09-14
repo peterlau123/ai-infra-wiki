@@ -140,3 +140,4 @@ created: 2026-07-07
 - [[PPT Master Templates Guide]]
 - [[Browser Automation Workflows]]
 - [[Agent Skills Development Guide]]
+- [[../AI-Cluster/Papers/Agent-Skills/Agent-Workflow-Survey|Agent Workflow 综述要点笔记]] - 24个系统能力/架构对比 + 标准化缺失分析
