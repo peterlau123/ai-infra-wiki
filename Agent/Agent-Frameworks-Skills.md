@@ -140,3 +140,4 @@ created: 2026-07-07
 - [[PPT Master Templates Guide]]
 - [[Browser Automation Workflows]]
 - [[Agent Skills Development Guide]]
+- [[Agent-Skill-Evaluation-Evolution]] - 综述：skill 演化四大范式 + 六类评测基准
