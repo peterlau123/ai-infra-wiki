@@ -136,6 +136,7 @@ created: 2026-07-07
 ## Related Notes
 
 - [[Agent-Mechanisms/MOC]] - Claude Code Subagent / Workflow / Agent Teams 机制分析
+- [[Agent-Cognition/Global-Workspace-J-Space]] - LLM 内部涌现的全局工作空间（Anthropic J-space，可解释性）
 - [[Deep Agents Usage Patterns]]
 - [[PPT Master Templates Guide]]
 - [[Browser Automation Workflows]]
