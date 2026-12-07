@@ -1,5 +1,5 @@
 ---
-tags: [paper, rl, grpo]
+tags: [type/paper, domain/rl]
 arxiv: 2402.03300
 source: Papers/Reinforcement_learning/The Illustrated GRPO.pdf
 created: 2026-07-04

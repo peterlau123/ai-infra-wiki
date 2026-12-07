@@ -1,5 +1,5 @@
 ---
-tags: [paper, training, context-parallel]
+tags: [type/paper, domain/training, domain/parallelism]
 source: Papers/Training/context_parallel.pdf
 arxiv: N/A (待查找)
 created: 2026-07-04

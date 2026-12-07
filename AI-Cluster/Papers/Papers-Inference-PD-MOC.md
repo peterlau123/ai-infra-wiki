@@ -1,5 +1,5 @@
 ---
-tags: [moc, inference, pd-separation]
+tags: [type/moc, domain/inference, domain/inference/pd-disaggregation]
 created: 2026-07-04
 ---
 

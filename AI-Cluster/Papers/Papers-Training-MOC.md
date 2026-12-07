@@ -1,5 +1,5 @@
 ---
-tags: [moc, training, parallelism]
+tags: [type/moc, domain/training, domain/parallelism]
 created: 2026-07-04
 ---
 

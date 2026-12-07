@@ -1,5 +1,5 @@
 ---
-tags: [claude-code, dynamic-workflow, ultracode, agent-mechanism, dsl]
+tags: [type/source-analysis, domain/agent/claude-code, domain/agent/workflow, entity/ultracode, domain/agent/mechanism, domain/compiler]
 created: 2026-07-07
 ---
 

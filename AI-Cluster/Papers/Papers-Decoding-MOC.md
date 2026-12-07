@@ -1,5 +1,5 @@
 ---
-tags: [moc, decoding, speculative]
+tags: [type/moc, domain/inference/decoding]
 created: 2026-07-04
 ---
 

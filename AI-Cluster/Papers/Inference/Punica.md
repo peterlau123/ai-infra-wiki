@@ -1,5 +1,5 @@
 ---
-tags: [paper, inference, lora, serving, multi-tenant, cuda]
+tags: [type/paper, domain/inference, domain/kernel]
 source: Papers/Inference/Punica.pdf
 arxiv: 2310.18547
 created: 2026-07-21

@@ -1,12 +1,5 @@
 ---
-tags:
-  - inference
-  - attention
-  - kernel
-  - flashinfer
-  - kv-cache
-  - paper
-  - mlsys
+tags: [domain/inference, domain/attention, domain/kernel, domain/inference/kv-cache, type/paper, entity/mlsys]
 arxiv: 2501.01005
 source: MLSys 2025
 created: 2026-08-18

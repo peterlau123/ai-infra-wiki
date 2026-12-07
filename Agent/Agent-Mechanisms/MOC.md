@@ -1,5 +1,5 @@
 ---
-tags: [index, moc, claude-code, agent-mechanisms]
+tags: [type/moc, domain/agent/claude-code, domain/agent/mechanism]
 created: 2026-07-07
 ---
 

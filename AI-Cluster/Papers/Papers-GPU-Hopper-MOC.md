@@ -1,5 +1,5 @@
 ---
-tags: [moc, gpu, hopper]
+tags: [type/moc, domain/hardware]
 created: 2026-07-04
 ---
 

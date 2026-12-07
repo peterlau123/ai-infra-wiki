@@ -1,5 +1,5 @@
 ---
-tags: [paper, inference, pd-separation]
+tags: [type/paper, domain/inference, domain/inference/pd-disaggregation]
 arxiv: 2401.09670
 source: Papers/Inference/pd分离/DistServe.pdf
 created: 2026-07-04

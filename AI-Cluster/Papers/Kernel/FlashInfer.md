@@ -1,5 +1,5 @@
 ---
-tags: [paper, kernel, attention, flexible]
+tags: [type/paper, domain/kernel, domain/attention]
 source: Papers/Kernel/flashinfer.pdf
 arxiv: N/A (library, no arxiv paper)
 created: 2026-07-04

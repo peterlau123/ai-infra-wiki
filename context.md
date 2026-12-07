@@ -1,3 +1,7 @@
+---
+tags: [type/source-analysis, entity/7-zip, domain/compression]
+---
+
 # 7-Zip Source Code Context
 
 ## Project Structure (Top-Level)

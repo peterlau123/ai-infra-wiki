@@ -1,5 +1,5 @@
 ---
-tags: [paper, communication, model-parallelism, distributed-training]
+tags: [type/paper, domain/communication, domain/parallelism, domain/training]
 arxiv: 1909.08053
 source: Papers/Communication/Megatron-LM.pdf
 created: 2026-07-04

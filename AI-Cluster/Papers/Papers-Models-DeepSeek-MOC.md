@@ -1,5 +1,5 @@
 ---
-tags: [moc, models, deepseek]
+tags: [type/moc, domain/models, entity/deepseek]
 created: 2026-07-04
 ---
 

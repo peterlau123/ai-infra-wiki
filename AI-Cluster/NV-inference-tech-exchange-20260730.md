@@ -1,3 +1,7 @@
+---
+tags: [type/insight, domain/inference, domain/inference/pd-disaggregation, domain/inference/kv-cache, entity/nvidia]
+---
+
 # NV 推理技术交流会 2026/07/30
 
 - **时间：** 09:36 - 11:05 GMT+8

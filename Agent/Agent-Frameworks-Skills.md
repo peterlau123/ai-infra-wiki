@@ -1,5 +1,5 @@
 ---
-tags: [agent-frameworks, agent-skills, tools, index]
+tags: [domain/agent, domain/agent/skills, type/moc]
 created: 2026-07-07
 ---
 

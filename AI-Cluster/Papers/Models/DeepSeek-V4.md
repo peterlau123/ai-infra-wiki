@@ -1,5 +1,5 @@
 ---
-tags: [paper, models, deepseek, moe, attention, long-context]
+tags: [type/paper, domain/models, entity/deepseek, domain/models/moe, domain/attention]
 source: Papers/Models/DeepSeek-V4.pdf
 arxiv: 2606.19348
 created: 2026-07-20

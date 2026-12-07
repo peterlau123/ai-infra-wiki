@@ -1,5 +1,5 @@
 ---
-tags: [moc, benchmark, slo]
+tags: [type/moc, domain/benchmark]
 created: 2026-07-04
 ---
 

@@ -1,5 +1,5 @@
 ---
-tags: [paper, kernel, attention, memory-efficient]
+tags: [type/paper, domain/kernel, domain/attention]
 arxiv: 2205.14135
 source: Papers/Kernel/flashattention-1.pdf
 created: 2026-07-04

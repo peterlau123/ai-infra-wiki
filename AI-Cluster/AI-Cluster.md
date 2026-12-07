@@ -1,5 +1,5 @@
 ---
-tags: [index, moc]
+tags: [type/moc]
 ---
 
 # AI Cluster

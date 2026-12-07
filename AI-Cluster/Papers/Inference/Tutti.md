@@ -1,5 +1,5 @@
 ---
-tags: [paper, inference, kv-cache, ssd, prefix-caching]
+tags: [type/paper, domain/inference, domain/inference/kv-cache, domain/storage]
 source: https://arxiv.org/abs/2605.03375
 created: 2026-07-12
 ---

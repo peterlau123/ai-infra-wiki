@@ -1,5 +1,5 @@
 ---
-tags: [moc, kernel, flashattention, memory]
+tags: [type/moc, domain/kernel]
 created: 2026-07-04
 ---
 

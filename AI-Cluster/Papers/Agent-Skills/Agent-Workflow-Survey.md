@@ -1,5 +1,5 @@
 ---
-tags: [agent, agent-workflow, survey, multi-agent, MAS, orchestration, standardization, specification]
+tags: [domain/agent, domain/agent/workflow, type/survey, domain/agent/multi-agent, domain/agent/orchestration]
 created: 2026-09-14
 arxiv: ""
 source: Papers/Agent-Skills/Agent-Workflow-Survey.pdf

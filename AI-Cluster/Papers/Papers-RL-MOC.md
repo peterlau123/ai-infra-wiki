@@ -1,5 +1,5 @@
 ---
-tags: [moc, rl, grpo]
+tags: [type/moc, domain/rl]
 created: 2026-07-04
 ---
 

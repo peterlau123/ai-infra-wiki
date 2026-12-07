@@ -1,5 +1,5 @@
 ---
-tags: [moc, roofline, profiling]
+tags: [type/moc, domain/systems/profiling]
 created: 2026-07-04
 ---
 

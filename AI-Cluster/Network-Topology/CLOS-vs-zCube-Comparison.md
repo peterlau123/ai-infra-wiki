@@ -1,7 +1,7 @@
 ---
 aliases: [CLOS vs zCube, 拓扑对比]
 created: 2026-07-04
-tags: [comparison, topology]
+tags: [type/comparison, domain/network]
 ---
 
 # CLOS vs zCube 拓扑对比分析

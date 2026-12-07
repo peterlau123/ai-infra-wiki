@@ -1,10 +1,5 @@
 ---
-tags:
-  - hermes-agent
-  - kanban
-  - architecture
-  - agent-orchestration
-  - source-analysis
+tags: [entity/hermes, domain/agent/orchestration, type/source-analysis]
 created: 2026-08-13
 source: NousResearch/hermes-agent (main branch, commit fa83af3f9)
 ---

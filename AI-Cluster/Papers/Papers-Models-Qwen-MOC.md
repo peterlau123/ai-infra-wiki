@@ -1,5 +1,5 @@
 ---
-tags: [moc, models, qwen]
+tags: [type/moc, domain/models, entity/qwen]
 created: 2026-07-04
 ---
 
