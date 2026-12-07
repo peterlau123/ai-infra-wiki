@@ -9,8 +9,6 @@
 ## 一、PD（Prefill-Decode）分离架构
 
 ### 架构方案
-
-- 使用 **NVIDIA Dynamo** + NoA Token 实现 PD 分离
 - KV cache 管理方案集成
 - 推理引擎：**vLLM + SGLang + TensorRT-LLM（TRT-LLM）**
 - Group 分组调度部署在 K8S 上，实现 PD 分离
