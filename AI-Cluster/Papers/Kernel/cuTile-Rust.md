@@ -1,5 +1,5 @@
 ---
-tags: [paper, kernel, gpu, rust, tiling, safe-programming, llm-inference]
+tags: [type/paper, domain/kernel, domain/hardware, domain/languages, domain/systems/memory-safety, domain/inference]
 arxiv: 2606.15991
 source: Papers/Kernel/cuTile-Rust.pdf
 created: 2026-08-04

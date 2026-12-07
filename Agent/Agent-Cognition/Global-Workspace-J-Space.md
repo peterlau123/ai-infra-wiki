@@ -1,11 +1,5 @@
 ---
-tags:
-  - interpretability
-  - agent-cognition
-  - anthropic
-  - global-workspace
-  - jacobian
-  - blog-notes
+tags: [domain/agent/cognition, entity/anthropic, type/blog]
 created: 2026-08-06
 ---
 

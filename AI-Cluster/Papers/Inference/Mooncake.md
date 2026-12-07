@@ -1,5 +1,5 @@
 ---
-tags: [paper, inference, pd-separation]
+tags: [type/paper, domain/inference, domain/inference/pd-disaggregation]
 source: Papers/Inference/pd分离/mooncake.pdf
 arxiv: 2407.00012
 created: 2026-07-04

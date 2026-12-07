@@ -1,5 +1,5 @@
 ---
-tags: [paper, communication, pipeline-parallelism, zero-bubble]
+tags: [type/paper, domain/communication, domain/parallelism]
 arxiv: 2401.10241
 source: Papers/Communication/zero_bubble_pipeline_parallelism.pdf
 created: 2026-07-04

@@ -1,5 +1,5 @@
 ---
-tags: [paper, gpu, hopper]
+tags: [type/paper, domain/hardware]
 source: Papers/GPU/Hopper/Dissecting the NVIDIA Hopper Architecture.pdf
 arxiv: N/A (NVIDIA whitepaper)
 created: 2026-07-04

@@ -1,5 +1,5 @@
 ---
-tags: [paper, models, deepseek, moe]
+tags: [type/paper, domain/models, entity/deepseek, domain/models/moe]
 arxiv: 2405.04434
 source: Papers/Models/Deepseek/DeepSeekV2.pdf
 created: 2026-07-04

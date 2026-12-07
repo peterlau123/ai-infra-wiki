@@ -1,12 +1,5 @@
 ---
-tags:
-  - paper
-  - llm-inference
-  - performance-optimization
-  - nvidia
-  - moe
-  - config-search
-  - arxiv
+tags: [type/paper, domain/inference, domain/systems/performance, entity/nvidia, domain/models/moe, domain/systems]
 ---
 
 # AIConfigurator (arXiv 2601.06288) — 要点笔记

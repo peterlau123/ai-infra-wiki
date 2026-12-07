@@ -1,5 +1,5 @@
 ---
-tags: [paper, communication, quantization, all-reduce]
+tags: [type/paper, domain/communication, domain/inference]
 source: Papers/Communication/FlashCommunicationV2.pdf
 arxiv: N/A (待查找)
 created: 2026-07-04

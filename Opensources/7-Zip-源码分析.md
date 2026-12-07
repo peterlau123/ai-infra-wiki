@@ -1,13 +1,7 @@
 ---
 source: 7-Zip 26.02 源码 (7-zip.org)
 date: 2026-07-12
-tags:
-  - 开源/7-Zip
-  - 压缩算法/LZMA
-  - 压缩算法/LZMA2
-  - 性能优化/汇编
-  - 开源/项目管理
-  - 软件工程/学习启示
+tags: [entity/7-zip, domain/compression, domain/systems/performance, domain/systems]
 ---
 
 # 7-Zip 源码分析：算法、工程与开源启示

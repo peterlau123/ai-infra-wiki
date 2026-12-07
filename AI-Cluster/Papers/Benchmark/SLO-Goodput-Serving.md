@@ -1,5 +1,5 @@
 ---
-tags: [paper, benchmark, slo]
+tags: [type/paper, domain/benchmark]
 source: Papers/Benchmark/Revisiting SLO and Goodput Metrics in LLM Serving.pdf
 arxiv: N/A (待查找)
 created: 2026-07-04

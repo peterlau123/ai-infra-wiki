@@ -1,5 +1,5 @@
 ---
-tags: [claude-code, agent-teams, multi-agent, research-preview]
+tags: [domain/agent/claude-code, domain/agent/multi-agent]
 created: 2026-07-07
 ---
 

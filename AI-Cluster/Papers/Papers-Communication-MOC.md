@@ -1,5 +1,5 @@
 ---
-tags: [moc, communication, distributed-training]
+tags: [type/moc, domain/communication, domain/training]
 created: 2026-07-04
 ---
 

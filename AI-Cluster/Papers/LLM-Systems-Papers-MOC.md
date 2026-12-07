@@ -1,5 +1,5 @@
 ---
-tags: [moc, papers, llm-systems]
+tags: [type/moc, domain/systems]
 created: 2026-07-04
 ---
 

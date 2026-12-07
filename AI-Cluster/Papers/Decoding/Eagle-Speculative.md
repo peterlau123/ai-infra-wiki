@@ -1,5 +1,5 @@
 ---
-tags: [paper, decoding, speculative]
+tags: [type/paper, domain/inference/decoding]
 arxiv: 2401.15077
 source: Papers/Decoding/p-eagle.pdf
 created: 2026-07-04

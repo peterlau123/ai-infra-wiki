@@ -1,7 +1,7 @@
 ---
 aliases: [LLM Traffic]
 created: 2026-07-04
-tags: [traffic, distributed-training]
+tags: [domain/training]
 ---
 
 # LLM Training Traffic Patterns

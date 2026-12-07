@@ -1,13 +1,5 @@
 ---
-tags:
-  - inference
-  - attention
-  - co-design
-  - nvidia
-  - gqa
-  - long-context
-  - tensorrt-llm
-  - blog-notes
+tags: [domain/inference, domain/attention, domain/systems, entity/nvidia, type/blog]
 created: 2026-08-06
 ---
 

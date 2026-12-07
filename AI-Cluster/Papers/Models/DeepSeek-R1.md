@@ -1,5 +1,5 @@
 ---
-tags: [paper, models, deepseek, reasoning]
+tags: [type/paper, domain/models, entity/deepseek]
 arxiv: 2501.12948
 source: Papers/Models/Deepseek/DeepSeek-R1.pdf
 created: 2026-07-04

@@ -1,5 +1,5 @@
 ---
-tags: [moc, models, minimax]
+tags: [type/moc, domain/models, entity/minimax]
 created: 2026-08-19
 ---
 

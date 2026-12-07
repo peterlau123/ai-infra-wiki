@@ -1,5 +1,5 @@
 ---
-tags: [paper, communication, memory-optimization, distributed-training]
+tags: [type/paper, domain/communication, domain/training]
 arxiv: 1910.02054
 source: Papers/Communication/ZeRO.pdf
 created: 2026-07-04

@@ -1,5 +1,5 @@
 ---
-tags: [paper, decoding, speculative]
+tags: [type/paper, domain/inference/decoding]
 arxiv: 2401.10774
 source: Papers/Decoding/medusa.pdf
 created: 2026-07-04

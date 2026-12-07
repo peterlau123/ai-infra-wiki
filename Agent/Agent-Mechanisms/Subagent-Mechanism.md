@@ -1,5 +1,5 @@
 ---
-tags: [claude-code, subagent, agent-mechanism, mdi]
+tags: [domain/agent/claude-code, domain/agent, domain/agent/mechanism]
 created: 2026-07-07
 ---
 

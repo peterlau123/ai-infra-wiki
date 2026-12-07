@@ -1,5 +1,5 @@
 ---
-tags: [paper, models, minimax, moe, msa, sparse-attention, multimodal, long-context]
+tags: [type/paper, domain/models, entity/minimax, domain/models/moe, domain/attention]
 source: 本机权重 /data/models/MiniMax-M3-W8A8 (config.json) + arXiv 2606.13392
 arxiv: 2606.13392
 created: 2026-08-19

@@ -1,5 +1,5 @@
 ---
-tags: [soft-skill, 管理, 技术管理, 读书笔记]
+tags: [skill/management, type/reading-notes]
 created: 2026-08-04
 status: 在读
 ---

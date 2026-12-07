@@ -1,8 +1,5 @@
 ---
-tags:
-  - 开源软件/TileLang
-  - GPU/算子开发
-  - 编译器
+tags: [entity/tilelang, domain/kernel, domain/compiler]
 source: https://tilelang.tile-ai.cn/get_started/overview.html
 version: 0.1.13
 date: 2026-08-12
