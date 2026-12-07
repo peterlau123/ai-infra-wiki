@@ -16,6 +16,10 @@ AI训练集群知识库
 
 - [[LLM-Training-Traffic-Patterns]]
 
+## Inference
+
+- [[Inference/Attention-CoDesign-NVIDIA]] - NVIDIA 注意力机制软硬件协同设计（GQA/Hsz/KV state/并行四指南）
+
 ## Papers Library
 
 See [[Papers/LLM-Systems-Papers-MOC]] for full index.
