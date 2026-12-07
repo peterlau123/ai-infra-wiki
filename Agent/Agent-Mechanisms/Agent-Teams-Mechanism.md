@@ -1,5 +1,5 @@
 ---
-tags: [domain/agent/claude-code, domain/agent/multi-agent]
+tags: [type/source-analysis, domain/agent/claude-code, domain/agent/multi-agent]
 created: 2026-07-07
 ---
 

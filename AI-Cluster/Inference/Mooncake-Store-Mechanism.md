@@ -1,5 +1,5 @@
 ---
-tags: [domain/inference, domain/inference/kv-cache, entity/mooncake, domain/storage, domain/inference/pd-disaggregation, entity/kimi]
+tags: [type/source-analysis, domain/inference, domain/inference/kv-cache, entity/mooncake, domain/storage, domain/inference/pd-disaggregation, entity/kimi]
 source: kvcache-ai/Mooncake 仓库 design/store/mooncake-store.md + 源码
 created: 2026-08-19
 rating: ⭐⭐⭐⭐⭐

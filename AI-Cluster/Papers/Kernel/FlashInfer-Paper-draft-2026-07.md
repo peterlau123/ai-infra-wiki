@@ -1,3 +1,11 @@
+---
+tags: [type/paper, domain/kernel, domain/attention, entity/mlsys]
+arxiv: 2501.01005
+source: MLSys 2025
+created: 2026-07-22
+note: 早期草稿；正式笔记见 [[FlashInfer-Paper]]
+---
+
 # FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving
 
 > **论文链接**: https://arxiv.org/abs/2501.01005  

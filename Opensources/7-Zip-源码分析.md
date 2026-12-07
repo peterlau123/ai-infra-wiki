@@ -1,7 +1,7 @@
 ---
 source: 7-Zip 26.02 源码 (7-zip.org)
 date: 2026-07-12
-tags: [entity/7-zip, domain/compression, domain/systems/performance, domain/systems]
+tags: [type/source-analysis, entity/7-zip, domain/compression, domain/systems/performance, domain/systems]
 ---
 
 # 7-Zip 源码分析：算法、工程与开源启示

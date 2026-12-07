@@ -1,5 +1,5 @@
 ---
-tags: [entity/tilelang, domain/kernel, domain/compiler]
+tags: [type/blog, entity/tilelang, domain/kernel, domain/compiler]
 source: https://tilelang.tile-ai.cn/get_started/overview.html
 version: 0.1.13
 date: 2026-08-12

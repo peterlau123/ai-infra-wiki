@@ -1,5 +1,5 @@
 ---
-tags: [type/paper, domain/agent, domain/agent/skills, type/survey]
+tags: [domain/agent, domain/agent/skills, type/survey]
 arxiv: 2606.11435
 source: Papers/Agent-Skills/Agent-Skill-Evaluation-Evolution.pdf
 created: 2026-08-04

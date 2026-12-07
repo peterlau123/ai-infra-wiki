@@ -1,7 +1,7 @@
 ---
 source: Bitfield Consulting (bitfieldconsulting.com/posts/rewrite-in-rust)
 date: 2026-08-07
-tags: [domain/systems, domain/systems/memory-safety, domain/languages]
+tags: [type/blog, domain/systems, domain/systems/memory-safety, domain/languages]
 ---
 
 # 用 Rust 重写整个世界？

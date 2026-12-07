@@ -1,8 +1,8 @@
 # Seeded by OpenKnowledge when this project was created. Edit freely.
 .DS_Store
 
-# pi agent skill cache (generated, machine-local)
-.pi/cache/
-
 # Obsidian workspace layout (machine-local UI state)
 .obsidian/workspace.json
+
+# pi agent 状态与缓存（机器本地）
+.pi/

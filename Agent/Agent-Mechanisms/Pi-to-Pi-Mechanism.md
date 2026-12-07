@@ -1,5 +1,5 @@
 ---
-tags: [domain/agent, entity/pi, domain/agent/mechanism, domain/agent/orchestration, domain/agent/multi-agent]
+tags: [type/source-analysis, domain/agent, entity/pi, domain/agent/mechanism, domain/agent/orchestration, domain/agent/multi-agent]
 created: 2026-08-05
 ---
 
