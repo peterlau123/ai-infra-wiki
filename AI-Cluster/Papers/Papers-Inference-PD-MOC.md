@@ -23,6 +23,7 @@ Prefill-Decode 分离推理优化论文索引。
 
 ### Mooncake
 - [[Mooncake]] - KVCache transfer optimization
+- [[Mooncake-Store-Mechanism]] - 分布式 KV Cache 存储引擎（Master/Client 架构、副本/驱逐/多级存储）
 
 ### MemServe
 - [[MemServe]] - Memory-centric serving
