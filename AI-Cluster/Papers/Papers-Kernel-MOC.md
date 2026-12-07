@@ -15,7 +15,8 @@ GPU Kernel 优化论文索引。
 - [[FlashAttention-v3]] - Hopper architecture optimization
 
 ### FlashInfer
-- [[FlashInfer]] - Flexible attention kernels
+- [[FlashInfer]] - Flexible attention kernels (vLLM 源码视角)
+- [[FlashInfer-Paper]] - MLSys 2025 论文：Block-Sparse + JIT 定制 + 动态调度
 
 ### Safe Kernel Programming
 - [[cuTile-Rust]] - Fearless concurrency on the GPU (Rust ownership for tile kernels)
