@@ -17,6 +17,9 @@ GPU Kernel 优化论文索引。
 ### FlashInfer
 - [[FlashInfer]] - Flexible attention kernels
 
+### Safe Kernel Programming
+- [[cuTile-Rust]] - Fearless concurrency on the GPU (Rust ownership for tile kernels)
+
 ### Speculative Decoding Kernels
 - [[Fast-Inference-Speculative]] - Speculative decoding kernels
 
