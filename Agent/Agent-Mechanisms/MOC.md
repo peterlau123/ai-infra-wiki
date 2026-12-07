@@ -72,3 +72,11 @@ created: 2026-07-07
 
 - [[../../AI-Cluster/Papers/Papers-Agentic-RL-MOC|Agent RL Papers]]
 - [[../../AI-Cluster/AI-Cluster|AI Cluster Home]]
+
+---
+
+## 跨框架机制：Pi Agent
+
+| 机制 | 核心工具 | 文件 | 特点 |
+|------|----------|------|------|
+| 🔁 **Pi-to-Pi（对等通信）** | `coms_*` / `coms_net_*` | [[Pi-to-Pi-Mechanism]] | 两个对等 agent 双向直聊，无 orchestrator（Unix socket / HTTP-SSE hub） |
