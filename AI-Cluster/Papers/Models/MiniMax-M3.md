@@ -138,5 +138,5 @@ rating: ⭐⭐⭐⭐⭐
 - 模型: https://huggingface.co/MiniMaxAI/MiniMax-M3
 - Kernel: https://github.com/MiniMax-AI/MSA
 - 本机权重: /data/models/MiniMax-M3-W8A8（87 分片 safetensors）
-- [[FlashInfer-Paper|FlashInfer 论文笔记]]（块级稀疏注意力参考）
-- [[DeepSeek-V4|DeepSeek-V4 笔记]]（百万上下文对比）
+- [[FlashInfer-Paper\|FlashInfer 论文笔记]]（块级稀疏注意力参考）
+- [[DeepSeek-V4\|DeepSeek-V4 笔记]]（百万上下文对比）

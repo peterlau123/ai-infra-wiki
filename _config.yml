@@ -1,0 +1,78 @@
+title: AI Infra Wiki
+description: AI 基础设施知识库 — GPU 集群架构、网络拓扑、分布式训练/推理系统、论文笔记
+lang: zh-CN
+
+# GitHub Pages 项目站点会自动挂在前缀下，relative_url 已适配，这里留空即可
+url: ""
+repository: peterlau123/ai-infra-wiki
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# 均为 GitHub Pages 白名单插件，无需自定义构建流程
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+  - jekyll-sitemap
+
+# 让无 frontmatter 的 .md 也能渲染（如 README.md）
+optional_front_matter:
+  remove_originals: false
+
+# 把 [文本](相对/路径.md) 自动转成站点内链
+relative_links:
+  enabled: true
+  collections: false
+
+# 缺 title 字段时，用正文第一个 H1 作为页面标题
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: false
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+# _attachments/ 存放笔记里的图片，需显式包含（Jekyll 默认排除下划线开头的目录）
+include:
+  - _attachments
+
+# 顶部导航（路径需带 .html，与页面实际 URL 一致）
+nav:
+  - title: 首页
+    url: "/"
+  - title: 论文
+    url: "/AI-Cluster/Papers/LLM-Systems-Papers-MOC.html"
+  - title: Agent
+    url: "/Agent/Agent-Mechanisms/MOC.html"
+  - title: 集群
+    url: "/AI-Cluster/AI-Cluster.html"
+  - title: 开源
+    url: "/Opensources/Rewriting-World-in-Rust.html"
+  - title: 标签规范
+    url: "/标签规范.html"
+
+# 非内容文件：不进站点（仓库文件本身仍保留在 git 中）
+exclude:
+  - .git
+  - .github
+  - .pi
+  - .obsidian
+  - .codex
+  - .cursor
+  - .opencode
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - AGENTS.md
+  - opencode.json
+  - Knowledge-Index.base

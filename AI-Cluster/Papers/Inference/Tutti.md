@@ -59,7 +59,7 @@ NVMe 是为高速度、低延迟的存储设备（如 SSD 固态硬盘）设计�
 - GPU file pool + NVMe file pool + P2P 内存映射表
 - CPU 仅负责每层异步加载一次 I/O kernel
 
-![[Pasted image 20260721211910.png|564]]
+![[Pasted image 20260721211910.png\|564]]
 
 ### GPU io_uring (gio_uring)
 
