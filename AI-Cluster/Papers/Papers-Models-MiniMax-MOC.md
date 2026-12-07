@@ -21,8 +21,8 @@ MiniMax 系列模型索引。
 ## 相关
 
 - [[Mooncake-Store-Mechanism]] - M3 长上下文部署的 KV 存储底座
-- [[Papers-Inference-PD-MOC|Inference PD 论文索引]]
+- [[Papers-Inference-PD-MOC\|Inference PD 论文索引]]
 
 ## Cross-References
 
-- [[../../AI-Cluster/AI-Cluster|AI Cluster Home]]
+- [[../../AI-Cluster/AI-Cluster\|AI Cluster Home]]

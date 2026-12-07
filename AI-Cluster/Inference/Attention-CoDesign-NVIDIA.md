@@ -111,4 +111,4 @@ FlashAttention 三个融合步骤：BMM1 (Q·Kᵀ, Tensor Core) → online softm
 
 - 本文: https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference/
 - 上篇: 《AI Model Co-Design: Hardware-Friendly LLM Design》
-- 关联笔记: [[Papers-Inference-PD-MOC|Inference PD 论文]]、[[Eagle-Speculative|Eagle 推测解码]]（推测解码可抬升 decode 算术强度）
+- 关联笔记: [[Papers-Inference-PD-MOC\|Inference PD 论文]]、[[Eagle-Speculative\|Eagle 推测解码]]（推测解码可抬升 decode 算术强度）

@@ -3,7 +3,7 @@ aliases: [zCube, Z-Cube, ZCube拓扑]
 created: 2026-07-04
 tags: [network-topology, sigcomm2025, cost-effective]
 papers: "[[zCube-SIGCOMM2025]]"
-related: "[[ATOP-System]]", "[[Rail-Optimized-Fat-Tree]]"
+related: ["[[ATOP-System]]", "[[Rail-Optimized-Fat-Tree]]"]
 ---
 
 # zCube Network Topology

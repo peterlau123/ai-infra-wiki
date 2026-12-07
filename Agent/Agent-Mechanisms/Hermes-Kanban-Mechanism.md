@@ -227,5 +227,5 @@ Gateway 内嵌的 dispatcher 轮询流程：
 
 - 源码: `/data/lx/ai-engineer/hermes-agent/`
 - 设计文档: `docs/hermes-kanban-v1-spec.pdf`（仓库内）
-- [[Agent-Frameworks-Skills|Agent 框架与技能]]
-- [[Pi-to-Pi-Mechanism|Pi-to-Pi 对等通信机制]]
+- [[Agent-Frameworks-Skills\|Agent 框架与技能]]
+- [[Pi-to-Pi-Mechanism\|Pi-to-Pi 对等通信机制]]

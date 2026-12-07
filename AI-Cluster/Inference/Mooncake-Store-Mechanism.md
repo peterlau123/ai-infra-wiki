@@ -196,5 +196,5 @@ Mooncake Store **构建在 Transfer Engine 之上**：
 - 设计文档: docs/source/design/store/mooncake-store.md
 - vLLM 集成 blog: https://vllm.ai/blog/mooncake-store
 - 本机克隆: /tmp/mooncake（分析用）
-- [[MiniMax-M3|MiniMax-M3 模型笔记]]
-- [[FlashInfer-Paper|FlashInfer 论文笔记]]
+- [[MiniMax-M3\|MiniMax-M3 模型笔记]]
+- [[FlashInfer-Paper\|FlashInfer 论文笔记]]

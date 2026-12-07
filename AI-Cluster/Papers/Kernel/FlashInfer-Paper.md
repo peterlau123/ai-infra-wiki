@@ -264,6 +264,6 @@ while not finished:
 
 - 论文: https://arxiv.org/abs/2501.01005
 - 项目: https://flashinfer.ai | GitHub: https://github.com/flashinfer-ai/flashinfer
-- [[FlashAttention-v1|FlashAttention v1 笔记]]
-- [[FlashInfer|FlashInfer 已有笔记（vLLM 源码视角）]]
-- [[Papers-Inference-PD-MOC|Inference PD 论文索引]]
+- [[FlashAttention-v1\|FlashAttention v1 笔记]]
+- [[FlashInfer\|FlashInfer 已有笔记（vLLM 源码视角）]]
+- [[Papers-Inference-PD-MOC\|Inference PD 论文索引]]
