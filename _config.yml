@@ -49,14 +49,16 @@ include:
 nav:
   - title: 首页
     url: "/"
+  - title: AI Infra
+    url: "/AI-Cluster/AI-Cluster.html"
   - title: 论文
     url: "/AI-Cluster/Papers/LLM-Systems-Papers-MOC.html"
   - title: Agent
     url: "/Agent/Agent-Mechanisms/MOC.html"
-  - title: 集群
-    url: "/AI-Cluster/AI-Cluster.html"
   - title: 开源
     url: "/Opensources/Rewriting-World-in-Rust.html"
+  - title: 全部笔记
+    url: "/笔记总览.html"
   - title: 标签规范
     url: "/标签规范.html"
 
@@ -74,5 +76,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - AGENTS.md
+  - README.md
   - opencode.json
   - Knowledge-Index.base
+  - .ok

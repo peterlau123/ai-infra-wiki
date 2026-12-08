@@ -10,10 +10,12 @@ AI 基础设施知识库 — GPU 集群架构、网络拓扑、分布式训练/�
 
 | 板块 | 内容 |
 |------|------|
+| [AI Infra 全景](AI-Cluster/AI-Cluster.md) | GPU 集群架构、网络拓扑、推理机制、行业洞察 |
+| [网络与组网](AI-Cluster/Network-Topology/RoCE-QoS-Chain.md) | RoCE QoS 链路、zCube/ATOP/CLOS 拓扑对比 |
 | [论文总索引](AI-Cluster/Papers/LLM-Systems-Papers-MOC.md) | 全部论文笔记的汇总目录 |
-| [集群与拓扑](AI-Cluster/AI-Cluster.md) | GPU 集群架构、网络拓扑、行业洞察 |
 | [Agent 机制](Agent/Agent-Mechanisms/MOC.md) | Agent 框架、编排、多智能体机制 |
 | [开源项目分析](Opensources/Rewriting-World-in-Rust.md) | 7-Zip、Rust 重写、TileLang |
+| **[全部笔记](笔记总览.md)** | **站点所有笔记 + 附件的完整清单（自动生成，无遗漏）** |
 
 ## 论文分类
 

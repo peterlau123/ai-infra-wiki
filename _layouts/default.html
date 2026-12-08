@@ -16,10 +16,7 @@
   <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
   <nav class="site-nav">
     {%- for item in site.nav %}
-    {%- assign hit = site.pages | where: "url", item.url | first %}
-    {%- if hit or item.url == "/" %}
     <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
-    {%- endif %}
     {%- endfor %}
   </nav>
 </header>
