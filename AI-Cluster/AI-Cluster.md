@@ -11,6 +11,7 @@ AI训练集群知识库
 - [[zCube-Topology]] - SIGCOMM 2025高性价比拓扑
 - [[ATOP-System]] - 自动拓扑优化流水线
 - [[CLOS-vs-zCube-Comparison]] - 拓扑对比分析
+- [[RoCE-QoS-Chain]] - RoCE QoS 链路：DSCP → TC → PFC 与排查
 
 ## Training
 
