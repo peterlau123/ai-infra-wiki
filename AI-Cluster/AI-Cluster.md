@@ -21,7 +21,7 @@ graph TD
   R --> F["🤖 6 Automation"]
 
   A --> A1["✅ Mooncake-Store-Mechanism<br/>✅ NV 推理交流会<br/>📄 PD 分离 · 投机解码 · 评测"]
-  A --> A2["⬜ SGLang · vLLM · DeepInfer"]
+  A --> A2["✅ SGLang 上下文并行(CP/DCP)<br/>⬜ SGLang 其他 · vLLM · DeepInfer"]
 
   B --> B1["🟡 仅论文层：Training / RL MOC"]
 
@@ -55,7 +55,8 @@ graph TD
 
 | 层级 | 条目 | 状态 |
 |------|------|------|
-| 框架 | SGLang — RadixAttention / 调度 / PD 分离 | ⬜ 待补 |
+| 框架 | SGLang — RadixAttention / 调度 / PD 分离 | 🟡 部分（见下行） |
+| 框架 | [[SGLang-Context-Parallelism]] — 上下文并行（`--attention-context-parallel-size` / `--dcp-size`） | ✅ |
 | 框架 | vLLM — PagedAttention / V1 引擎 / KV 传输 | ⬜ 待补 |
 | 框架 | DeepInfer | ⬜ 待补 |
 | 机制 | [[Mooncake-Store-Mechanism]] — KV Cache 池化存储（源码分析） | ✅ |
