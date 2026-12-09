@@ -26,7 +26,7 @@ graph TD
   B --> B1["🟡 仅论文层：Training / RL MOC"]
 
   C --> C1["✅ zCube · ATOP · CLOS 对比"]
-  C --> C2["✅ RoCE-QoS-Chain<br/>✅ 训练流量模型"]
+  C --> C2["✅ RoCE-QoS-Chain<br/>✅ NCCL 集合通信原语<br/>✅ 训练流量模型"]
 
   D --> D1["✅ FlashAttention · FlashInfer · cuTile"]
 
@@ -82,6 +82,7 @@ graph TD
 | 拓扑 | [[ATOP-System]] — 自动拓扑优化流水线 | ✅ |
 | 对比 | [[CLOS-vs-zCube-Comparison]] — CLOS vs zCube | ✅ |
 | 链路/协议 | [[RoCE-QoS-Chain]] — DSCP → TC → PFC 全链路与排查 | ✅ |
+| 通信原语 | [[NCCL-Communication-Primitives]] — AllReduce / AllGather / ReduceScatter / Broadcast（含原理图） | ✅ |
 | 流量模型 | [[LLM-Training-Traffic-Patterns]] — LLM 训练流量特征 | ✅ |
 | 论文 | → [[Papers-Communication-MOC]]（Megatron-LM / ZeRO-DeepSpeed / ZeroBubble / FlashCommunicationV2） | ✅ |
 | 图示 | ![[CLOSE.png]] ![[zCube.png]] | ✅ |
