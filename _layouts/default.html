@@ -44,6 +44,43 @@
 </script>
 <script src="{{ '/assets/js/wiki.js' | relative_url }}" defer></script>
 
+{%- comment %}MathJax：按需加载（页面含 $ 时），多 CDN 回退{% endcomment %}
+<script>
+  (function () {
+    var probe = document.querySelector('.content');
+    if (!probe) return;
+    var text = probe.textContent || '';
+    if (text.indexOf('$') === -1 && text.indexOf('\\(') === -1) return;
+
+    // 必须在 MathJax 脚本加载前完成配置
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+
+    var sources = [
+      'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js',
+      'https://fastly.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js',
+      'https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js',
+      'https://registry.npmmirror.com/mathjax/3.2.2/files/es5/tex-mml-chtml.js'
+    ];
+    var i = 0;
+    (function load() {
+      if (i >= sources.length) return;
+      var s = document.createElement('script');
+      s.src = sources[i++];
+      s.async = true;
+      s.onerror = load;
+      document.head.appendChild(s);
+    })();
+  })();
+</script>
+
 {%- comment %}Mermaid 图表：把 ```mermaid 代码块渲染成图（多 CDN 回退，任一失败仍保留源码可读）{% endcomment %}
 <script type="module">
   const blocks = Array.from(document.querySelectorAll('code.language-mermaid'));
