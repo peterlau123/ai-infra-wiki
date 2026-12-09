@@ -2,9 +2,9 @@
 tags: [type/moc]
 ---
 
-# AI Cluster
+# AI Infra
 
-AI训练集群知识库
+AI 基础设施知识库：训练集群架构、网络拓扑、推理机制与论文笔记
 
 ## Network Topology
 
