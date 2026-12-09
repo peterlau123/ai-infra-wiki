@@ -1,5 +1,10 @@
 # AI Infra Wiki
 
+[![build](https://img.shields.io/github/actions/workflow/status/peterlau123/ai-infra-wiki/ci.yml?branch=main&label=build&logo=github&logoColor=white)](https://github.com/peterlau123/ai-infra-wiki/actions/workflows/ci.yml)
+[![deploy](https://img.shields.io/github/actions/workflow/status/peterlau123/ai-infra-wiki/pages.yml?branch=main&label=deploy&logo=githubactions&logoColor=white)](https://github.com/peterlau123/ai-infra-wiki/actions/workflows/pages.yml)
+[![site](https://img.shields.io/website?url=https%3A%2F%2Fpeterlau123.github.io%2Fai-infra-wiki%2F&label=site&up_message=online&down_message=offline)](https://peterlau123.github.io/ai-infra-wiki/)
+[![updated](https://img.shields.io/github/last-commit/peterlau123/ai-infra-wiki/main?label=updated)](https://github.com/peterlau123/ai-infra-wiki/commits/main)
+
 AI 基础设施知识库 — GPU 集群架构、网络拓扑、分布式训练/推理系统、论文阅读笔记。
 
 ## 目录结构
