@@ -154,6 +154,7 @@ Method IDs are `UInt64` (`CMethodId` typedef in `Common/MethodId.h`).
 ## 3. CPP/7zip/Common/ — Key Interface & Utility Files
 
 ### Registration Infrastructure
+
 | File | Purpose |
 |---|---|
 | `RegisterCodec.h` | `CCodecInfo` struct, `RegisterCodec()` API, REGISTER_CODEC_* macros |
@@ -161,6 +162,7 @@ Method IDs are `UInt64` (`CMethodId` typedef in `Common/MethodId.h`).
 | `MethodId.h` | `CMethodId = UInt64` typedef |
 
 ### Coder Infrastructure
+
 | File | Purpose |
 |---|---|
 | `CreateCoder.h` / `CreateCoder.cpp` | `CCreatedCoder`, `CreateCoder_Id()`, `FindMethod_Index()`, `CExternalCodecs` for dynamic plugin loading |
@@ -169,6 +171,7 @@ Method IDs are `UInt64` (`CMethodId` typedef in `Common/MethodId.h`).
 | `MethodProps.*` | Property parsing for compression methods |
 
 ### Stream Utilities
+
 | File | Purpose |
 |---|---|
 | `FileStreams.*` | `CInFileStream`, `COutFileStream` |
@@ -178,6 +181,7 @@ Method IDs are `UInt64` (`CMethodId` typedef in `Common/MethodId.h`).
 | `InBuffer.*`, `OutBuffer.*` | Buffered I/O |
 
 ### Progress
+
 | File | Purpose |
 |---|---|
 | `ProgressUtils.*` | `CLocalProgress` — local progress reporting |
@@ -188,6 +192,7 @@ Method IDs are `UInt64` (`CMethodId` typedef in `Common/MethodId.h`).
 ## 4. CPP/7zip/UI/Console/ — Console Application Structure
 
 ### Entry Points
+
 | File | Purpose |
 |---|---|
 | `Main.cpp` | `WinMain` for Windows GUI subsystem console? |
@@ -195,6 +200,7 @@ Method IDs are `UInt64` (`CMethodId` typedef in `Common/MethodId.h`).
 | `Main2()` | Defined in `UI/Common/ArchiveCommandLine.cpp` |
 
 ### UI/Common (shared between Console/GUI/FileManager)
+
 | File | Purpose |
 |---|---|
 | `ArchiveCommandLine.*` | Parses CLI args, `Main2()` entry point |
@@ -208,6 +214,7 @@ Method IDs are `UInt64` (`CMethodId` typedef in `Common/MethodId.h`).
 | `CompressCall.*` / `CompressCall2.*` | Compression call wrappers |
 
 ### Console-Specific Files
+
 | File | Purpose |
 |---|---|
 | `List.cpp` | `ListArchives()` — archive listing output |
