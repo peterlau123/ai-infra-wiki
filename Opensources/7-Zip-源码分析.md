@@ -534,6 +534,7 @@ D:\workspace\7zip\
 ### 4.4 CPP/7zip/Common/ — 关键接口与工具文件
 
 #### 注册基础设施
+
 | File | Purpose |
 |---|---|
 | `RegisterCodec.h` | `CCodecInfo` 结构体, `RegisterCodec()` API, REGISTER_CODEC_* 宏 |
@@ -541,6 +542,7 @@ D:\workspace\7zip\
 | `MethodId.h` | `CMethodId = UInt64` typedef |
 
 #### 编解码器基础设施
+
 | File | Purpose |
 |---|---|
 | `CreateCoder.h` / `CreateCoder.cpp` | `CCreatedCoder`, `CreateCoder_Id()`, `FindMethod_Index()`, `CExternalCodecs` 用于动态插件加载 |
@@ -549,6 +551,7 @@ D:\workspace\7zip\
 | `MethodProps.*` | 压缩方法的属性解析 |
 
 #### 流工具
+
 | File | Purpose |
 |---|---|
 | `FileStreams.*` | `CInFileStream`, `COutFileStream` |
@@ -558,6 +561,7 @@ D:\workspace\7zip\
 | `InBuffer.*`, `OutBuffer.*` | 缓冲 I/O |
 
 #### 进度
+
 | File | Purpose |
 |---|---|
 | `ProgressUtils.*` | `CLocalProgress` — 本地进度报告 |
@@ -566,6 +570,7 @@ D:\workspace\7zip\
 ### 4.5 CPP/7zip/UI/Console/ — 控制台应用结构
 
 #### 入口点
+
 | File | Purpose |
 |---|---|
 | `Main.cpp` | Windows GUI 子系统控制台的 `WinMain` |
@@ -573,6 +578,7 @@ D:\workspace\7zip\
 | `Main2()` | 定义在 `UI/Common/ArchiveCommandLine.cpp` |
 
 #### UI/Common（Console/GUI/FileManager 共享）
+
 | File | Purpose |
 |---|---|
 | `ArchiveCommandLine.*` | 解析 CLI 参数, `Main2()` 入口点 |
@@ -586,6 +592,7 @@ D:\workspace\7zip\
 | `CompressCall.*` / `CompressCall2.*` | 压缩调用包装器 |
 
 #### Console 专属文件
+
 | File | Purpose |
 |---|---|
 | `List.cpp` | `ListArchives()` — 档案列表输出 |
