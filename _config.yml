@@ -47,19 +47,19 @@ include:
 
 # 顶部导航（路径需带 .html，与页面实际 URL 一致）
 nav:
-  - title: 首页
+  - title: "🏠 首页"
     url: "/"
-  - title: AI Infra
+  - title: "🏗️ AI Infra"
     url: "/AI-Cluster/AI-Cluster.html"
-  - title: 论文
+  - title: "📄 论文"
     url: "/AI-Cluster/Papers/LLM-Systems-Papers-MOC.html"
-  - title: Agent
+  - title: "🤖 Agent"
     url: "/Agent/Agent-Mechanisms/MOC.html"
-  - title: 开源
+  - title: "🧩 开源"
     url: "/Opensources/Rewriting-World-in-Rust.html"
-  - title: 全部笔记
+  - title: "🗂️ 全部笔记"
     url: "/笔记总览.html"
-  - title: 标签规范
+  - title: "🏷️ 标签规范"
     url: "/标签规范.html"
 
 # 非内容文件：不进站点（仓库文件本身仍保留在 git 中）

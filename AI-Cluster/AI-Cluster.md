@@ -4,22 +4,52 @@ created: 2026-07-04
 updated: 2026-12-08
 ---
 
-# AI Infra
+# 🏗️ AI Infra
 
 AI 基础设施知识库。本页按**工程对象**分 6 类；论文阅读笔记仍按领域归档在 `Papers/` 下，每类给出「论文层」入口。
 
-图例：✅ 已有笔记 · 🟡 部分 / 论文层已有 · ⬜ 待补
+## 🧭 分类总览
+
+```mermaid
+graph TD
+  R["🏗️ AI Infra"]
+  R --> A["🧠 1 Inference Framework"]
+  R --> B["💪 2 Training Framework<br/>暂保留"]
+  R --> C["🌐 3 Network and Communication"]
+  R --> D["⚡ 4 Kernels"]
+  R --> E["🔌 5 Hardware"]
+  R --> F["🤖 6 Automation"]
+
+  A --> A1["✅ Mooncake-Store-Mechanism<br/>✅ NV 推理交流会<br/>📄 PD 分离 · 投机解码 · 评测"]
+  A --> A2["⬜ SGLang · vLLM · DeepInfer"]
+
+  B --> B1["🟡 仅论文层：Training / RL MOC"]
+
+  C --> C1["✅ zCube · ATOP · CLOS 对比"]
+  C --> C2["✅ RoCE-QoS-Chain<br/>✅ 训练流量模型"]
+
+  D --> D1["✅ FlashAttention · FlashInfer · cuTile"]
+
+  E --> E1["✅ Hopper · Attention-CoDesign · Roofline"]
+  E --> E2["⬜ 光互连 / OCS / CPO"]
+
+  F --> F1["✅ Skills · Workflow · Agentic RL"]
+  F --> F2["⬜ RSI"]
+```
+
+图例：✅ 已有笔记 · 🟡 部分 / 论文层已有 · ⬜ 待补 · 📄 论文索引
 
 | # | 分类 | 一句话 |
 |---|------|--------|
-| 1 | [Inference Framework](#1-inference-framework) | 推理引擎（SGLang / vLLM / DeepInfer）与推理机制 |
-| 2 | [Training Framework](#2-training-framework) | 训练框架（**暂保留**，暂无资料） |
-| 3 | [Network and Communication](#3-network-and-communication) | 拓扑、链路协议、集合通信、流量模型 |
-| 4 | [Kernels](#4-kernels) | Attention / GEMM / 算子 DSL 与推理 Kernel |
-| 5 | [Hardware](#5-hardware) | GPU 架构、软硬件协同、性能剖析、光互连 |
-| 6 | [Automation](#6-automation) | Skills、Agent 机制、Agentic RL、RSI |
+| 1 | [🧠 Inference Framework](#1--inference-framework) | 推理引擎（SGLang / vLLM / DeepInfer）与推理机制 |
+| 2 | [💪 Training Framework](#2--training-framework) | 训练框架（**暂保留**，暂无资料） |
+| 3 | [🌐 Network and Communication](#3--network-and-communication) | 拓扑、链路协议、集合通信、流量模型 |
+| 4 | [⚡ Kernels](#4--kernels) | Attention / GEMM / 算子 DSL 与推理 Kernel |
+| 5 | [🔌 Hardware](#5--hardware) | GPU 架构、软硬件协同、性能剖析、光互连 |
+| 6 | [🤖 Automation](#6--automation) | Skills、Agent 机制、Agentic RL、RSI |
+| 📎 | [附录](#附录) | 论文总索引 / 模型结构 / 行业洞察 / 站点清单 |
 
-## 1. Inference Framework
+## 1. 🧠 Inference Framework
 
 推理引擎与服务系统：源码 / 机制 / 调度视角为主，论文层单独索引。
 
@@ -34,7 +64,7 @@ AI 基础设施知识库。本页按**工程对象**分 6 类；论文阅读笔�
 | 论文 | → [[Papers-Inference-PD-MOC]]（DistServe / Splitwise / Tutti / Punica / Mooncake） | ✅ |
 | 纪要 | [[NV-inference-tech-exchange-20260730]] — NVIDIA 推理技术交流 | ✅ |
 
-## 2. Training Framework
+## 2. 💪 Training Framework
 
 > **本类暂保留，暂无自有资料。** 框架层笔记待补（Megatron-LM / DeepSpeed / FSDP / veRL）；目前只有论文层内容。
 
@@ -44,7 +74,7 @@ AI 基础设施知识库。本页按**工程对象**分 6 类；论文阅读笔�
 | 论文 | → [[Papers-Training-MOC]]（ZeroBubble / ContextParallel / Sequence-Parallelism） | 🟡 论文层 |
 | 论文 | → [[Papers-RL-MOC]]（GRPO / DistFlow / HybridFlow） | 🟡 论文层 |
 
-## 3. Network and Communication
+## 3. 🌐 Network and Communication
 
 | 层级 | 条目 | 状态 |
 |------|------|------|
@@ -56,7 +86,7 @@ AI 基础设施知识库。本页按**工程对象**分 6 类；论文阅读笔�
 | 论文 | → [[Papers-Communication-MOC]]（Megatron-LM / ZeRO-DeepSpeed / ZeroBubble / FlashCommunicationV2） | ✅ |
 | 图示 | ![[CLOSE.png]] ![[zCube.png]] | ✅ |
 
-## 4. Kernels
+## 4. ⚡ Kernels
 
 | 层级 | 条目 | 状态 |
 |------|------|------|
@@ -65,7 +95,7 @@ AI 基础设施知识库。本页按**工程对象**分 6 类；论文阅读笔�
 | 工具链 | [[TileLang-Introduction]] — TileLang DSL | ✅ |
 | 待补 | Triton / CUTLASS / CuTe DSL / DeepGEMM | ⬜ 待补 |
 
-## 5. Hardware
+## 5. 🔌 Hardware
 
 | 层级 | 条目 | 状态 |
 |------|------|------|
@@ -74,7 +104,7 @@ AI 基础设施知识库。本页按**工程对象**分 6 类；论文阅读笔�
 | 性能剖析 | → [[Papers-Profiling-Roofline-MOC]]（Roofline / 带宽建模） | ✅ |
 | 光互连 | 光互连与光交换（OCS / CPO） | ⬜ 待补 |
 
-## 6. Automation
+## 6. 🤖 Automation
 
 Skills 体系、Agent 机制、Agentic RL 与 RSI（Recursive Self-Improvement）。
 
@@ -91,7 +121,7 @@ Skills 体系、Agent 机制、Agentic RL 与 RSI（Recursive Self-Improvement�
 
 | 内容 | 入口 |
 |------|------|
-| 全部论文总索引 | [[LLM-Systems-Papers-MOC]] |
-| 模型结构（DeepSeek / Qwen / MiniMax） | [[Papers-Models-DeepSeek-MOC]] · [[Papers-Models-Qwen-MOC]] · [[Papers-Models-MiniMax-MOC]] |
-| 行业洞察 | [[梁文锋投资者交流会-要点]] |
-| 站点全量清单 | [[笔记总览]] |
+| 📄 全部论文总索引 | [[LLM-Systems-Papers-MOC]] |
+| 🧬 模型结构（DeepSeek / Qwen / MiniMax） | [[Papers-Models-DeepSeek-MOC]] · [[Papers-Models-Qwen-MOC]] · [[Papers-Models-MiniMax-MOC]] |
+| 🏭 行业洞察 | [[梁文锋投资者交流会-要点]] |
+| 🗂️ 站点全量清单 | [[笔记总览]] |
