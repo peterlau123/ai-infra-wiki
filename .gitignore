@@ -6,3 +6,6 @@
 
 # pi agent 状态与缓存（机器本地）
 .pi/
+
+# 构建时生成的元信息（由 CI 写入，不入库）
+_data/build.yml

@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta http-equiv="cache-control" content="no-cache, must-revalidate">
+<meta http-equiv="pragma" content="no-cache">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 {%- if site.google_analytics %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
@@ -28,6 +30,9 @@
 <footer class="site-footer">
   <p>
     {{ site.title }}
+    {%- assign build = site.data.build %}
+    · 🕒 构建于 {{ build.built_at | default: site.time | date: "%Y-%m-%d %H:%M UTC" }}
+    {%- if build.short and site.repository %} · <a href="https://github.com/{{ site.repository }}/commit/{{ build.commit }}" title="本次构建对应的提交"><code>{{ build.short }}</code></a>{% endif %}
     {%- if site.repository %} · <a href="https://github.com/{{ site.repository }}">GitHub 仓库</a>{% endif %}
   </p>
 </footer>

@@ -17,6 +17,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Record build info
+        run: |
+          mkdir -p _data
+          printf 'commit: "%s"\nshort: "%s"\nbuilt_at: %s\n' \
+            "${GITHUB_SHA}" "${GITHUB_SHA:0:7}" "$(date -u '+%Y-%m-%d %H:%M:%S +0000')" \
+            > _data/build.yml
+
       - name: Build site with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
