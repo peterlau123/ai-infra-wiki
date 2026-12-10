@@ -13,6 +13,7 @@ created: 2026-07-04
 - [[Efficient-LLM-Bandwidth]] - Bandwidth vs compute tradeoffs
 - [[MoE-Inference-Bench]] - MoE benchmarking
 - [[Efficient-Inference-Survey]] - Comprehensive survey
+- [[AIConfigurator]] - 用预测替代实测：算子级 PerfDatabase + Pareto 搜索（TTFT/TPOT MAPE 6.8%~22%）
 
 ## Key Metrics
 

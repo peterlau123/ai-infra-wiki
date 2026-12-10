@@ -1,5 +1,8 @@
 ---
 tags: [type/paper, domain/inference, domain/systems/performance, entity/nvidia, domain/models/moe, domain/systems]
+arxiv: 2601.06288
+source: https://arxiv.org/abs/2601.06288
+created: 2026-07-30
 ---
 
 # AIConfigurator (arXiv 2601.06288) — 要点笔记

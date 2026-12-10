@@ -28,6 +28,9 @@ Prefill-Decode 分离推理优化论文索引。
 ### MemServe
 - [[MemServe]] - Memory-centric serving
 
+### AIConfigurator
+- [[AIConfigurator]] - 数据驱动的推理配置搜索（PerfDatabase + Pareto，聚合式 vs 分离式对比，+101.6% 吞吐）
+
 ### TeriInfer
 - [[TeriInfer]] - Tiered inference architecture
 
