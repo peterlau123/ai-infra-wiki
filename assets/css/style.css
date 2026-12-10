@@ -227,3 +227,34 @@ img { max-width: 100%; height: auto; border-radius: var(--radius); }
   h2 { font-size: 1.25rem; }
   table { display: block; }
 }
+
+/* ---------- 页脚「检查更新」 ---------- */
+.update-check {
+  margin-left: .5rem;
+  padding: .1rem .5rem;
+  font: inherit;
+  font-size: .78rem;
+  line-height: 1.5;
+  color: var(--fg-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color .15s, border-color .15s;
+}
+
+.update-check:hover:not([disabled]) {
+  color: var(--fg);
+  border-color: var(--fg-muted);
+}
+
+.update-check[disabled] {
+  cursor: progress;
+  opacity: .7;
+}
+
+.update-check--stale {
+  color: #fff;
+  background: #bc4c00;
+  border-color: transparent;
+}
