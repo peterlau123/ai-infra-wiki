@@ -373,3 +373,4 @@ mHC:       在 4 条管道之间加了"可控阀门"，
 - [[DeepSeekV2]] — MLA + MoE 奠基
 - [[DeepSeek-R1]] — GRPO + RLVR 推理
 - [[DeepSeek-V3]] — MTP + MoE 扩展
+- [[DeepSeek-V4.1-Flash]] — 下一代 Flash：CSA2 分层复用（Full/Reindex/Reuse）+ 4 个 KV 源层
