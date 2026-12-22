@@ -27,6 +27,8 @@ graph LR
 
   M --> M1["🐋 DeepSeek<br/>V2/V3 · R1 · VL"]
   M --> M2["🐧 Qwen<br/>2.5-VL · Qwen3-VL"]
+  M --> M3["🦉 MiniMax<br/>M3"]
+  M --> M4["🔷 GLM<br/>GLM-5.3"]
 
   E --> E1["⏱️ Benchmarking<br/>SLO · Goodput"]
   E --> E2["📈 Roofline<br/>带宽建模"]
@@ -65,6 +67,9 @@ graph LR
 
 ### 🦉 MiniMax Series
 - [[Papers-Models-MiniMax-MOC]] — M3 模型结构与 MSA 稀疏注意力
+
+### 🔷 GLM Series
+- [[Papers-Models-GLM-MOC]] — GLM-5.3 网络结构、MLA/DSA 与 IndexShare 数据流
 
 ## 📈 Performance Engineering
 
