@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1280" width="1800" height="1280">
+  <defs>
+    <style>
+      .bg { fill: #f4f6fa; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 14; }
+      .title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif; font-size: 28px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif; font-size: 14px; fill: #475569; }
+      .panel-title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif; font-size: 18px; font-weight: 700; fill: #1e293b; }
+      .box-title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .box-text { font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif; font-size: 12.5px; fill: #334155; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace; font-size: 12px; fill: #1e293b; }
+      .mono-sm { font-family: 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace; font-size: 11px; fill: #475569; }
+      .badge-text { font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif; font-size: 12px; font-weight: 600; fill: #334155; }
+      .arrow { stroke: #475569; stroke-width: 1.8; fill: none; marker-end: url(#arr); }
+      .arrow-blue { stroke: #2563eb; stroke-width: 1.8; fill: none; marker-end: url(#arr-blue); }
+      .arrow-teal { stroke: #0d9488; stroke-width: 1.8; fill: none; stroke-dasharray: 6,4; marker-end: url(#arr-teal); }
+      .arrow-amber { stroke: #d97706; stroke-width: 1.8; fill: none; marker-end: url(#arr-amber); }
+      .arrow-res { stroke: #64748b; stroke-width: 1.6; fill: none; stroke-dasharray: 5,4; marker-end: url(#arr-gray); }
+      .node-io { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.5; }
+      .node-norm { fill: #fef9c3; stroke: #ca8a04; stroke-width: 1.4; }
+      .node-q { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.5; }
+      .node-kv { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.5; }
+      .node-cache { fill: #dcfce7; stroke: #16a34a; stroke-width: 1.6; }
+      .node-idx { fill: #ede9fe; stroke: #7c3aed; stroke-width: 1.5; }
+      .node-shared { fill: #ccfbf1; stroke: #0d9488; stroke-width: 1.5; stroke-dasharray: 5,3; }
+      .node-attn { fill: #bfdbfe; stroke: #1d4ed8; stroke-width: 2; }
+      .node-dense { fill: #ffedd5; stroke: #ea580c; stroke-width: 1.5; }
+      .node-moe { fill: #fef3c7; stroke: #d97706; stroke-width: 1.5; }
+      .node-out { fill: #fce7f3; stroke: #db2777; stroke-width: 1.5; }
+      .container-moe { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; stroke-dasharray: 6,4; }
+      .container-idx { fill: #faf5ff; stroke: #a78bfa; stroke-width: 1.6; stroke-dasharray: 6,4; }
+      .container-ffn { fill: #fffbeb; stroke: #f59e0b; stroke-width: 1.4; stroke-dasharray: 6,4; }
+      .op-add { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    </style>
+
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" x="0" y="0" width="1800" height="1280"/>
+
+  <!-- Header -->
+  <text class="title" x="36" y="44">GLM-5.3 网络结构与张量数据流总览（GlmMoeDsaForCausalLM）</text>
+  <text class="subtitle" x="36" y="70">~753B 总参数 / ~40B 激活 · 78 层（3 Dense + 75 MoE） · MLA + DSA Lightning Indexer + IndexShare（21 Full + 57 Shared） · 1M 上下文</text>
+
+  <!-- Legend Chips -->
+  <g transform="translate(1150, 26)">
+    <rect x="0" y="0" width="120" height="28" rx="6" class="node-q"/>
+    <text x="60" y="18" text-anchor="middle" class="badge-text">MLA Q/KV</text>
+    <rect x="132" y="0" width="120" height="28" rx="6" class="node-idx"/>
+    <text x="192" y="18" text-anchor="middle" class="badge-text">Full Indexer</text>
+    <rect x="264" y="0" width="136" height="28" rx="6" class="node-shared"/>
+    <text x="332" y="18" text-anchor="middle" class="badge-text">Shared 复用索引</text>
+    <rect x="412" y="0" width="102" height="28" rx="6" class="node-cache"/>
+    <text x="463" y="18" text-anchor="middle" class="badge-text">KV Cache</text>
+    <rect x="526" y="0" width="90" height="28" rx="6" class="node-moe"/>
+    <text x="571" y="18" text-anchor="middle" class="badge-text">MoE</text>
+  </g>
+
+  <!-- ==================== LEFT PANEL: MACRO STACK ==================== -->
+  <rect class="panel" x="32" y="96" width="528" height="1152" rx="14"/>
+  <text class="panel-title" x="56" y="130">① 宏观堆叠与 IndexShare 层调度（78 层）</text>
+
+  <!-- Input token_ids -->
+  <rect class="node-io" x="136" y="152" width="320" height="44" rx="8"/>
+  <text class="box-title" x="296" y="172" text-anchor="middle">Input token_ids</text>
+  <text class="mono-sm" x="296" y="188" text-anchor="middle">[B, S]  (max S = 1,048,576)</text>
+  <line class="arrow" x1="296" y1="196" x2="296" y2="222"/>
+
+  <!-- Token Embedding -->
+  <rect class="node-q" x="106" y="222" width="380" height="52" rx="8"/>
+  <text class="box-title" x="296" y="245" text-anchor="middle">Token Embedding</text>
+  <text class="mono-sm" x="296" y="263" text-anchor="middle">vocab 154,880 → hidden 6,144  [B, S, 6144]</text>
+  <line class="arrow" x1="296" y1="274" x2="296" y2="304"/>
+
+  <!-- Dense Container L0-L2 -->
+  <rect class="container-ffn" x="64" y="304" width="464" height="158" rx="10"/>
+  <text class="box-title" x="82" y="328">Dense 层：L0 – L2（first_k_dense_replace = 3）</text>
+  <rect class="node-dense" x="84" y="340" width="424" height="32" rx="6"/>
+  <text class="mono" x="296" y="361" text-anchor="middle">L0 · Full Indexer · MLA · Dense SwiGLU (12288)</text>
+  <rect class="node-dense" x="84" y="380" width="424" height="32" rx="6"/>
+  <text class="mono" x="296" y="401" text-anchor="middle">L1 · Full Indexer · MLA · Dense SwiGLU (12288)</text>
+  <rect class="node-dense" x="84" y="420" width="424" height="32" rx="6"/>
+  <text class="mono" x="296" y="441" text-anchor="middle">L2 · Full Indexer · MLA · Dense SwiGLU (12288)</text>
+
+  <line class="arrow" x1="296" y1="462" x2="296" y2="492"/>
+
+  <!-- MoE + IndexShare Container L3-L77 -->
+  <rect class="container-moe" x="64" y="492" width="464" height="446" rx="10"/>
+  <text class="box-title" x="82" y="518">MoE + IndexShare 层：L3 – L77（共 75 层）</text>
+  <text class="box-text" x="82" y="538">18 层 Full Indexer + 57 层 Shared Indexer · 共享 topk_idx，独立 MLA KV</text>
+
+  <!-- 4-Layer Cycle Sub-box -->
+  <rect x="84" y="554" width="424" height="222" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text class="box-text" x="100" y="576" font-weight="700">典型 4 层 IndexShare 周期（每 4 层重算 1 次索引）</text>
+
+  <!-- Cycle Full Layer -->
+  <rect class="node-idx" x="100" y="588" width="320" height="38" rx="6"/>
+  <text class="mono" x="260" y="611" text-anchor="middle">Layer k · Full Indexer · MLA + MoE</text>
+
+  <!-- Cycle Shared Layers -->
+  <rect class="node-shared" x="100" y="638" width="320" height="34" rx="6"/>
+  <text class="mono" x="260" y="659" text-anchor="middle">Layer k+1 · Shared · 复用 topk_idx</text>
+
+  <rect class="node-shared" x="100" y="682" width="320" height="34" rx="6"/>
+  <text class="mono" x="260" y="703" text-anchor="middle">Layer k+2 · Shared · 复用 topk_idx</text>
+
+  <rect class="node-shared" x="100" y="726" width="320" height="34" rx="6"/>
+  <text class="mono" x="260" y="747" text-anchor="middle">Layer k+3 · Shared · 复用 topk_idx</text>
+
+  <!-- topk_idx reuse bus inside cycle -->
+  <line x1="420" y1="607" x2="462" y2="607" stroke="#0d9488" stroke-width="2"/>
+  <line x1="462" y1="607" x2="462" y2="743" stroke="#0d9488" stroke-width="2"/>
+  <line class="arrow-teal" x1="462" y1="655" x2="424" y2="655"/>
+  <line class="arrow-teal" x1="462" y1="699" x2="424" y2="699"/>
+  <line class="arrow-teal" x1="462" y1="743" x2="424" y2="743"/>
+  <text x="476" y="675" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace" font-size="10.5" fill="#0f766e" transform="rotate(90, 476, 675)">topk_idx [S,2048]</text>
+
+  <!-- MoE Summary Pills -->
+  <rect class="node-moe" x="84" y="794" width="424" height="36" rx="6"/>
+  <text class="mono" x="296" y="817" text-anchor="middle">MoE: 256 routed (top-8, ×2.5) + 1 shared · dim=2048</text>
+
+  <rect class="node-idx" x="84" y="840" width="424" height="36" rx="6"/>
+  <text class="mono" x="296" y="863" text-anchor="middle">总计: 21 Full (有索引权重) + 57 Shared = 78 层</text>
+
+  <rect class="node-cache" x="84" y="886" width="424" height="36" rx="6"/>
+  <text class="box-text" x="296" y="909" text-anchor="middle" font-weight="600">省去 3/4 索引打分 → 1M 上下文计算降 2.9× FLOPs</text>
+
+  <line class="arrow" x1="296" y1="938" x2="296" y2="968"/>
+
+  <!-- Final RMSNorm -->
+  <rect class="node-norm" x="126" y="968" width="340" height="44" rx="8"/>
+  <text class="box-title" x="296" y="988" text-anchor="middle">Final RMSNorm</text>
+  <text class="mono-sm" x="296" y="1004" text-anchor="middle">[B, S, 6144]</text>
+
+  <!-- Fork to LM Head & MTP -->
+  <line x1="296" y1="1012" x2="296" y2="1032" stroke="#475569" stroke-width="1.8"/>
+  <line x1="184" y1="1032" x2="416" y2="1032" stroke="#475569" stroke-width="1.8"/>
+  <line class="arrow" x1="184" y1="1032" x2="184" y2="1050"/>
+  <line class="arrow" x1="416" y1="1032" x2="416" y2="1050"/>
+
+  <!-- LM Head -->
+  <rect class="node-out" x="72" y="1050" width="224" height="60" rx="8"/>
+  <text class="box-title" x="184" y="1074" text-anchor="middle">LM Head</text>
+  <text class="mono-sm" x="184" y="1093" text-anchor="middle">6144 → 154,880</text>
+  <text class="mono-sm" x="184" y="1105" text-anchor="middle">Logits [B, S, 154880]</text>
+
+  <!-- MTP Branch -->
+  <rect class="node-shared" x="316" y="1050" width="200" height="60" rx="8"/>
+  <text class="box-title" x="416" y="1074" text-anchor="middle">MTP (NextN)</text>
+  <text class="box-text" x="416" y="1094" text-anchor="middle">多 Token 投机解码头</text>
+
+  <!-- Bottom Specs Card -->
+  <rect x="64" y="1132" width="464" height="96" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text class="box-title" x="82" y="1156">关键规格速查</text>
+  <text class="mono-sm" x="82" y="1178">• 参数精度: BF16 权重 / FP8 (E4M3) 服务量化</text>
+  <text class="mono-sm" x="82" y="1197">• 上下文/输出: 1,048,576 (1M) / 最大 128K 输出</text>
+  <text class="mono-sm" x="82" y="1216">• 推理模式: Thinking 常开 (low / high / max)</text>
+
+  <!-- ==================== RIGHT PANEL: SINGLE LAYER DATA FLOW ==================== -->
+  <rect class="panel" x="584" y="96" width="1184" height="1152" rx="14"/>
+  <text class="panel-title" x="610" y="130">② 单层端到端张量数据流（GlmMoeDsaDecoderLayer · 以 [S, 6144] 为例）</text>
+
+  <!-- h_in -->
+  <rect class="node-io" x="956" y="152" width="280" height="44" rx="8"/>
+  <text class="box-title" x="1096" y="172" text-anchor="middle">h_in (残差输入)</text>
+  <text class="mono-sm" x="1096" y="188" text-anchor="middle">[S, 6144]</text>
+
+  <!-- Far-left residual bus -->
+  <line x1="956" y1="174" x2="622" y2="174" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="622" y1="174" x2="622" y2="886" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line class="arrow-res" x1="622" y1="886" x2="986" y2="886"/>
+  <text x="610" y="540" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace" font-size="11" fill="#64748b" transform="rotate(-90, 610, 540)">Residual ① [S, 6144]</text>
+
+  <line class="arrow" x1="1096" y1="196" x2="1096" y2="218"/>
+
+  <!-- Input RMSNorm -->
+  <rect class="node-norm" x="956" y="218" width="280" height="38" rx="8"/>
+  <text class="box-title" x="1096" y="242" text-anchor="middle">Input RMSNorm  [S, 6144]</text>
+
+  <!-- 3-Way Fork Bar -->
+  <line x1="1096" y1="256" x2="1096" y2="274" stroke="#475569" stroke-width="1.8"/>
+  <line x1="806" y1="274" x2="1540" y2="274" stroke="#475569" stroke-width="1.8"/>
+  <line class="arrow-blue" x1="806" y1="274" x2="806" y2="296"/>
+  <line class="arrow-blue" x1="1146" y1="274" x2="1146" y2="296"/>
+  <line class="arrow" x1="1540" y1="274" x2="1540" y2="292"/>
+
+  <!-- Column A: MLA Query Path (cx=806) -->
+  <text x="806" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" font-family="Microsoft YaHei, sans-serif">MLA Query 低秩路径</text>
+  <rect class="node-q" x="664" y="296" width="284" height="46" rx="7"/>
+  <text class="box-title" x="806" y="316" text-anchor="middle">q_a_proj</text>
+  <text class="mono-sm" x="806" y="333" text-anchor="middle">6144 → 2048  (q_lora_rank)</text>
+  <line class="arrow-blue" x1="806" y1="342" x2="806" y2="364"/>
+
+  <rect class="node-norm" x="696" y="364" width="220" height="36" rx="7"/>
+  <text class="mono" x="806" y="386" text-anchor="middle">q_a_layernorm (RMSNorm)</text>
+  <line class="arrow-blue" x1="806" y1="400" x2="806" y2="422"/>
+
+  <rect class="node-q" x="664" y="422" width="284" height="46" rx="7"/>
+  <text class="box-title" x="806" y="442" text-anchor="middle">q_b_proj</text>
+  <text class="mono-sm" x="806" y="459" text-anchor="middle">2048 → 64 × (192 + 64)</text>
+  <line class="arrow-blue" x1="806" y1="468" x2="806" y2="490"/>
+
+  <rect class="node-q" x="656" y="490" width="300" height="58" rx="7"/>
+  <text class="box-title" x="806" y="512" text-anchor="middle">Split + Partial RoPE</text>
+  <text class="mono-sm" x="806" y="529" text-anchor="middle">q_nope [S,64,192] | q_rope [S,64,64]</text>
+  <text class="mono-sm" x="806" y="542" text-anchor="middle">q = cat → [S, 64, 256]</text>
+  <line class="arrow-blue" x1="806" y1="548" x2="806" y2="706"/>
+
+  <!-- Column B: MLA KV Path (cx=1146) -->
+  <text x="1146" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1" font-family="Microsoft YaHei, sans-serif">MLA KV 压缩路径</text>
+  <rect class="node-kv" x="992" y="296" width="308" height="46" rx="7"/>
+  <text class="box-title" x="1146" y="316" text-anchor="middle">kv_a_proj_with_mqa</text>
+  <text class="mono-sm" x="1146" y="333" text-anchor="middle">6144 → 512 + 64 (kv_lora + rope)</text>
+  <line class="arrow-blue" x1="1146" y1="342" x2="1146" y2="364"/>
+
+  <rect class="node-kv" x="992" y="364" width="308" height="42" rx="7"/>
+  <text class="mono" x="1146" y="389" text-anchor="middle">Split: c_KV [S,512] | k_rope [S,64]</text>
+  <line class="arrow-blue" x1="1146" y1="406" x2="1146" y2="428"/>
+
+  <rect class="node-norm" x="1008" y="428" width="276" height="38" rx="7"/>
+  <text class="mono" x="1146" y="451" text-anchor="middle">RMSNorm(c_KV) + RoPE(k_rope)</text>
+  <line class="arrow-blue" x1="1146" y1="466" x2="1146" y2="490"/>
+
+  <!-- MLA KV Cache -->
+  <rect class="node-cache" x="992" y="490" width="308" height="58" rx="8"/>
+  <text class="box-title" x="1146" y="514" text-anchor="middle">MLA KV Cache（每层独立）</text>
+  <text class="mono-sm" x="1146" y="534" text-anchor="middle">[S, 512+64] = 576 维/token · 不随 TP 切分</text>
+  <line class="arrow-blue" x1="1146" y1="548" x2="1146" y2="574"/>
+
+  <!-- kv_b_proj / absorption -->
+  <rect class="node-kv" x="992" y="574" width="308" height="58" rx="7"/>
+  <text class="box-title" x="1146" y="596" text-anchor="middle">kv_b_proj / 权重吸收</text>
+  <text class="mono-sm" x="1146" y="613" text-anchor="middle">Prefill: 展开 K(192) &amp; V(256) × 64H</text>
+  <text class="mono-sm" x="1146" y="626" text-anchor="middle">Decode: 吸收 W_UK/W_UV 直算 latent</text>
+  <line class="arrow-blue" x1="1146" y1="632" x2="1146" y2="706"/>
+
+  <!-- Column C: DSA Lightning Indexer (x=1340..1740, cx=1540) -->
+  <rect class="container-idx" x="1340" y="292" width="400" height="356" rx="10"/>
+  <text class="box-title" x="1358" y="318" fill="#5b21b6">DSA Lightning Indexer（21 层 Full 持有权重）</text>
+
+  <!-- q_I & k_I -->
+  <rect class="node-idx" x="1358" y="334" width="174" height="50" rx="6"/>
+  <text class="box-title" x="1445" y="355" text-anchor="middle">q_I: 32 × 128</text>
+  <text class="mono-sm" x="1445" y="373" text-anchor="middle">RoPE (interleave)</text>
+
+  <rect class="node-idx" x="1548" y="334" width="174" height="50" rx="6"/>
+  <text class="box-title" x="1635" y="355" text-anchor="middle">k_I: 128 维</text>
+  <text class="mono-sm" x="1635" y="373" text-anchor="middle">→ Indexer Cache</text>
+
+  <!-- weights_proj -->
+  <rect class="node-idx" x="1358" y="398" width="364" height="38" rx="6"/>
+  <text class="mono" x="1540" y="421" text-anchor="middle">weights_proj: 6144 → 32 (每头打分权重 w)</text>
+
+  <!-- Score equation -->
+  <rect class="node-idx" x="1358" y="448" width="364" height="48" rx="6"/>
+  <text class="box-title" x="1540" y="469" text-anchor="middle">I(t, s) = Σ_h w_{t,h} · ReLU(q_{I,t,h} · k_{I,s})</text>
+  <text class="mono-sm" x="1540" y="487" text-anchor="middle">轻量打分（FP8/BF16）· 覆盖历史全部 KV</text>
+
+  <!-- Top-K selection -->
+  <rect class="node-idx" x="1378" y="510" width="324" height="46" rx="7"/>
+  <text class="box-title" x="1540" y="531" text-anchor="middle">Top-K 选择（index_topk = 2048）</text>
+  <text class="mono-sm" x="1540" y="548" text-anchor="middle">输出: topk_idx [S, 2048]</text>
+
+  <!-- Shared bypass box -->
+  <rect class="node-shared" x="1358" y="572" width="364" height="58" rx="7"/>
+  <text class="box-title" x="1540" y="596" text-anchor="middle" fill="#0f766e">Shared 层（57 层）：跳过 Indexer</text>
+  <text class="mono-sm" x="1540" y="616" text-anchor="middle" fill="#0f766e">直接复用前序 Full 层的 topk_idx [S, 2048]</text>
+
+  <!-- Feed topk_idx into Sparse Core Attention -->
+  <polyline class="arrow-teal" points="1540,648 1540,742 1326,742"/>
+  <rect x="1392" y="718" width="132" height="22" rx="4" fill="#ccfbf1"/>
+  <text class="mono-sm" x="1458" y="733" text-anchor="middle" fill="#0f766e">topk_idx [S, 2048]</text>
+
+  <!-- Sparse Core Attention -->
+  <rect class="node-attn" x="680" y="706" width="644" height="72" rx="10"/>
+  <text class="box-title" x="1002" y="732" text-anchor="middle" fill="#1e3a8a">Sparse Core Attention（DSA · 每 Query 仅 Gather ≤ 2048 个 KV Token）</text>
+  <text class="mono" x="1002" y="756" text-anchor="middle" fill="#1e3a8a">O_attn = softmax(Q · K_topkᵀ / √256) · V_topk  →  [S, 64, 256] = [S, 16384]</text>
+  <line class="arrow" x1="1002" y1="778" x2="1002" y2="804"/>
+
+  <!-- o_proj -->
+  <rect class="node-q" x="832" y="804" width="340" height="44" rx="7"/>
+  <text class="box-title" x="1002" y="824" text-anchor="middle">o_proj (输出投影)</text>
+  <text class="mono-sm" x="1002" y="840" text-anchor="middle">16384 → 6144  [S, 6144]</text>
+  <line class="arrow" x1="1002" y1="848" x2="1002" y2="870"/>
+
+  <!-- Residual Add 1 -->
+  <circle class="op-add" cx="1002" cy="886" r="16"/>
+  <text x="1002" y="892" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">+</text>
+
+  <!-- Residual 2 tap -->
+  <line x1="1002" y1="902" x2="1002" y2="926" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="1002" y1="910" x2="622" y2="910" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="622" y1="910" x2="622" y2="1174" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line class="arrow-res" x1="622" y1="1174" x2="986" y2="1174"/>
+  <text x="610" y="1048" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace" font-size="11" fill="#64748b" transform="rotate(-90, 610, 1048)">Residual ② [S, 6144]</text>
+
+  <!-- Post-Attn RMSNorm -->
+  <rect class="node-norm" x="852" y="926" width="300" height="38" rx="8"/>
+  <text class="box-title" x="1002" y="950" text-anchor="middle">Post-Attn RMSNorm  [S, 6144]</text>
+  <line class="arrow" x1="1002" y1="964" x2="1002" y2="990"/>
+
+  <!-- FFN Container -->
+  <rect class="container-ffn" x="656" y="990" width="1084" height="146" rx="10"/>
+  <text class="box-title" x="674" y="1014">FFN 模块：前 3 层 Dense / 后 75 层 MoE（SwiGLU / SiLU）</text>
+
+  <!-- Dense FFN -->
+  <rect class="node-dense" x="674" y="1028" width="256" height="88" rx="8"/>
+  <text class="box-title" x="802" y="1056" text-anchor="middle">L0–L2: Dense SwiGLU</text>
+  <text class="mono-sm" x="802" y="1078" text-anchor="middle">6144 → 12288 → 6144</text>
+  <text class="mono-sm" x="802" y="1096" text-anchor="middle">intermediate_size = 12288</text>
+
+  <text x="954" y="1077" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" font-family="Microsoft YaHei, sans-serif">OR</text>
+
+  <!-- MoE FFN -->
+  <rect class="node-moe" x="980" y="1024" width="742" height="96" rx="8"/>
+  <rect x="996" y="1038" width="184" height="68" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.3"/>
+  <text class="box-title" x="1088" y="1064" text-anchor="middle">Router</text>
+  <text class="mono-sm" x="1088" y="1082" text-anchor="middle">6144 → 256 logits</text>
+  <text class="mono-sm" x="1088" y="1097" text-anchor="middle">Top-8 · scale ×2.5</text>
+
+  <line class="arrow-amber" x1="1180" y1="1072" x2="1206" y2="1072"/>
+
+  <rect x="1206" y="1038" width="232" height="68" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.3"/>
+  <text class="box-title" x="1322" y="1064" text-anchor="middle">256 Routed Experts</text>
+  <text class="mono-sm" x="1322" y="1082" text-anchor="middle">每 token 激活 8 个</text>
+  <text class="mono-sm" x="1322" y="1097" text-anchor="middle">SwiGLU dim = 2048</text>
+
+  <circle class="op-add" cx="1466" cy="1072" r="14"/>
+  <text x="1466" y="1078" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">+</text>
+  <line class="arrow-amber" x1="1438" y1="1072" x2="1452" y2="1072"/>
+  <line class="arrow-amber" x1="1496" y1="1072" x2="1480" y2="1072"/>
+
+  <rect x="1496" y="1038" width="210" height="68" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.3"/>
+  <text class="box-title" x="1601" y="1064" text-anchor="middle">1 Shared Expert</text>
+  <text class="mono-sm" x="1601" y="1082" text-anchor="middle">常驻激活</text>
+  <text class="mono-sm" x="1601" y="1097" text-anchor="middle">SwiGLU dim = 2048</text>
+
+  <!-- Output of FFN to Residual Add 2 -->
+  <line class="arrow" x1="1002" y1="1136" x2="1002" y2="1158"/>
+  <circle class="op-add" cx="1002" cy="1174" r="16"/>
+  <text x="1002" y="1180" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">+</text>
+  <line class="arrow" x1="1002" y1="1190" x2="1002" y2="1206"/>
+
+  <!-- h_next -->
+  <rect class="node-io" x="832" y="1206" width="340" height="34" rx="8"/>
+  <text class="box-title" x="1002" y="1228" text-anchor="middle">h_next  [S, 6144]  →  下一层 / Final RMSNorm</text>
+</svg>
