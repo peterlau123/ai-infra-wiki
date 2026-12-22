@@ -197,3 +197,79 @@ timeline
 - [[DeepSeek-R1]] — GRPO + RLVR
 - [[Papers-Models-DeepSeek-MOC]] — DeepSeek 系列论文索引
 - [[Papers-Models-MiniMax-MOC]] — 同期对比见 [[MiniMax-M3]]
+
+## FAQ
+
+### Q1. 按张量形状推导，单层前向怎么走？
+
+| 阶段 | 张量形状 | 核心动作 |
+|------|---------|---------|
+| 层输入 | `[S, 4, 5120]` | 4 条残差流 |
+| mHC 入口 | `[S, 4, 5120] → [S, 5120]` | `H(X_l)→[S,24]` 拆 `A[S,1,4]`(softmax) / `B[S,4,4]`(Sinkhorn 20) / `C[S,4,1]`(sigmoid)；`x̂ = A @ X_l` |
+| Q / KV 融合投影 | `[S, 5120] → [S, 1280] + [S, 512]` | `wq_a + wkv` 一次 GEMM (`5120×1792`) |
+| Q 展开 | `[S, 1280] → [S, 64, 512]` | `RMSNorm → wq_b → RoPE(后 64 维)` |
+| Indexer 打分 | `Q_I[S,32,128] × K_I[S_kv,128]` | 选 `Top-512`（Reindex 层仅扫 16384 候选池） |
+| Core Attention | `Q[S,64,512] × KV[S,640,512] → [S,64,512]` | `512`（稀疏）+ `128`（SWA）= 固定 `640` key |
+| 分组输出投影 | `[S, 64, 512] → [S, 8192] → [S, 5120]` | 8 组 × (`4096 → 1024`) 再汇到 `5120` |
+| mHC 出口 1 | `[S, 5120] → [S, 4, 5120]` | `X' = B @ X_l + C ⊗ F_attn` |
+| DeepSeekMoE | `[S, 5120] → [S, 2304] → [S, 5120]` | `384 选 6 + 1 shared`，`SwiGLU` 限幅 `10` |
+| mHC 出口 2 | `[S, 5120] → [S, 4, 5120]` | `X_{l+1} = B' @ X' + C' ⊗ F_moe` |
+
+### Q2. Full / Reindex / Reuse 三种层的输入输出有何区别？
+
+| 层类型 | 额外输入（来自前序层） | 本层新算 | 额外输出（传给后续层） |
+|--------|----------------------|---------|----------------------|
+| **Full**（L2/8/14/20） | 无 | `Q` + `main KV` + `SWA KV` + 全量 Indexer | `main KV` cache + `Top-512` 索引（L20 另产出 16384 池） |
+| **Reindex**（L24/28/32/36） | `main KV`（L20）+ 16384 候选池 | `Q` + `SWA KV` + 池内 Indexer | 新的 `Top-512` 索引 |
+| **Reuse**（其余 CSA2 层） | `main KV` + `Top-512` 索引 | `Q` + `SWA KV` | 无 |
+
+### Q3. SWA 具体怎么计算？为什么不能跨层共享？
+
+```text
+x̂ [S, 5120] → kv_swa [S, 512] → RoPE(后 64 维) → FP8 环形 buffer (仅保留最近 128 token)
+```
+
+- **纯 SWA 层（L0–L1）**：`Q [S, 64, 512]` 直接对最近 `128` 个 `SWA KV` 做注意力（窗口外 key 直接不存在）。
+- **CSA2 层（L2–L39）**：把 `128` 个 `SWA KV` 与 Indexer 选出的 `512` 个 `main KV` 拼成 `[S, 640, 512]` 再做一次注意力。
+- **每层自算 + FP8**：每层 `x̂` 不同，无法跨层共享；仅存 128 token（每层约 64 KB），保留 FP8 保证局部精度。
+
+### Q4. 第 1 / 2 / 3 / 24 / 25 层（0-base）分别是什么角色？
+
+| 层号 | 所属段 | 模式 | `m` | 额外输入 | 额外输出 |
+|------|--------|------|-----|---------|---------|
+| **L1** | SWA 层 | 纯 SWA（挂载 Engram） | — | 无 | 无（仅看 128 key） |
+| **L2** | Encoder | **Full** | `2` | 无 | `main KV_2` + `idx_2` |
+| **L3** | Encoder | **Reuse** | `2` | `main KV_2` + `idx_2` | 无 |
+| **L24** | Decoder | **Reindex** | `1` | `main KV_20` + 16384 池 | `idx_24` |
+| **L25** | Decoder | **Reuse** | `1` | `main KV_20` + `idx_24` | 无 |
+
+### Q5. CSA 到 CSA2 演进了什么？
+
+```mermaid
+flowchart LR
+    V30["V3.0: MLA<br/>KV 7168→512"] --> V32["V3.2: Indexer<br/>Top-k 稀疏"]
+    V32 --> V40["V4.0: CSA<br/>CSA(m=4)+HCA(128:1)+SWA"]
+    V40 --> V41["V4.1: CSA2<br/>去 HCA，改 Full/Reindex/Reuse<br/>全局 KV ≈ 890 B/token"]
+```
+
+| 维度 | CSA（V4） | CSA2（V4.1-Flash） |
+|------|----------|-------------------|
+| 分支结构 | 每层 `CSA + HCA + SWA` 三分支 | 取消独立 HCA，改 `L0–1` SWA + `L2–19` Encoder(`m=2`) + `L20–39` Decoder(`m=1`) |
+| KV 共享 | 每层独立算 KV | 仅 `L2/8/14/20` 四个 KV 源层，其余复用 |
+| 索引开销 | 每层全量打分 | Reindex 层只扫 `16384` 候选池，与上下文长度解耦 |
+| KV 精度 | 常规量化 | `main KV` 为 FP4（MXFP4）；`SWA KV` 为 FP8 |
+
+### Q6. 从 vLLM / SGLang 角度，应重点关注哪些参数？
+
+| 优先级 | 参数 / 配置项（vLLM / SGLang） | 架构理由 |
+|--------|------------------------------|---------|
+| **P0** | **EP / DP 并行**（`--enable-expert-parallel` / `--ep-size` + `--data-parallel-size`，压小 TP） | MLA KV 不可切 TP（`num_kv_heads = 1`），纯 TP=8 会 8 份复制 KV；FlashMLA 稀疏 Decode 内核按 64 query 头对齐，TP=4 已有 75% padding 浪费；路由专家占 GPU 权重 96.2%（FP4 `295.84 GB`），EP 切分最省访存（DeepInfer Prefill `EP2–8`、Decode `EP64–128`） |
+| **P0** | **Engram 表放置 / 切分**（`ENP` / CPU offload 开关） | Engram 表占 `202.76 GB`（39.7%）；8×H200 下跨 DP 切分每卡仅 `23.6 GiB`，优先常驻 HBM（4,800 GB/s）而非 PCIe offload（64 GB/s） |
+| **P0** | **EPLB / 专家负载均衡**（热专家副本、重排窗口） | `384 选 6` 在高并发长尾请求下易现热点，需靠统计窗口重排拉平 EP 负载 |
+| **P1** | **E/P/D 分离部署**（Prefill / Decode / VE 拆池） | Prefill 算力密集适合小 EP（2–8），Decode 访存密集适合大 EP（64–128），VE 可放便宜卡 |
+| **P1** | **投机解码（DSpark / MTP）**（如 `--speculative-config` 5-token draft） | 4×H200 实测平均接受长度 `3.39`（47.8%），有效摊薄 MoE decode 权重访存 |
+| **P1** | **异步调度 / CUDA Graph**（Zero-Overhead / Graph 捕获） | 消除 `schedule / post-process` 气泡，压低 FP4/FP8 反量化与稀疏索引小算子 launch 开销 |
+| **P2** | **稀疏 MLA 内核 & Prefix Cache**（启用 FlashMLA；仅持久化 `main KV`） | 仅 4 个 KV 源层（`L2/8/14/20`），全局 KV 仅 `890 B/token`，持久前缀缓存收益极高；`SWA KV`（128 token）放本地 host 状态槽位即可 |
+| **P2** | **量化与通信后端**（FP4 专家 / MXFP4 main KV + DeepEP / DeepGEMM） | Blackwell（SM100）可发挥原生 FP4 优势；H200 需关注反量化开销与通信算子融合 |
+
+

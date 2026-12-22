@@ -1,0 +1,90 @@
+/* =====================================================================
+ * mermaid-pro.css — Obsidian 全局 Mermaid 美化与动态流动效果
+ * 启用方法: 设置 -> 外观 (Appearance) -> CSS 代码片段 -> 开启 mermaid-pro
+ * ===================================================================== */
+
+/* 1. 容器与字体美化 */
+.mermaid {
+  text-align: center;
+  margin: 1.2em 0;
+}
+
+.mermaid svg {
+  max-width: 100%;
+  height: auto;
+  font-family: "Inter", "MiSans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.06));
+}
+
+/* 2. 节点圆角与边框质感 */
+.mermaid .node rect,
+.mermaid .node polygon,
+.mermaid .node circle,
+.mermaid .node ellipse {
+  rx: 8px;
+  ry: 8px;
+  stroke-width: 1.5px;
+  transition: filter 0.2s ease, stroke-width 0.2s ease;
+}
+
+.mermaid .node:hover rect,
+.mermaid .node:hover polygon {
+  stroke-width: 2.2px;
+  filter: brightness(1.06) drop-shadow(0 3px 8px rgba(59, 130, 246, 0.25));
+}
+
+/* 3. subgraph 分组框美化 */
+.mermaid .cluster rect {
+  rx: 12px;
+  ry: 12px;
+  stroke-width: 1.2px;
+  stroke-dasharray: 5 4;
+  fill-opacity: 0.35;
+}
+
+.mermaid .cluster-label text {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* 4. 动态流动连线动画 */
+@keyframes mermaid-flow-dash {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.mermaid .flowchart-link,
+.mermaid path.path {
+  stroke-width: 1.6px;
+  stroke-dasharray: 7 5;
+  animation: mermaid-flow-dash 1.2s linear infinite;
+}
+
+/* 虚线辅助边流动稍慢，区分主/辅数据流 */
+.mermaid .edge-pattern-dotted,
+.mermaid .edge-pattern-dashed {
+  stroke-dasharray: 4 4;
+  animation: mermaid-flow-dash 2s linear infinite;
+}
+
+/* 5. 尊重系统"减少动态效果"偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .mermaid .flowchart-link,
+  .mermaid path.path,
+  .mermaid .edge-pattern-dotted,
+  .mermaid .edge-pattern-dashed {
+    animation: none;
+    stroke-dasharray: none;
+  }
+}
+
+/* 6. 边标签圆角底色 */
+.mermaid .edgeLabel rect {
+  rx: 4px;
+  ry: 4px;
+  opacity: 0.92;
+}
