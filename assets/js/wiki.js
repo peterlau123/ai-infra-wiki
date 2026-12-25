@@ -146,7 +146,7 @@
         }
         frag.appendChild(img);
       } else {
-        var url = resolvePage(target);
+        var url = resolvePage(target) || resolveAsset(target);
         if (url) {
           var a = document.createElement('a');
           a.href = url;
