@@ -12,6 +12,7 @@ Agentic RL 论文索引。
 - [[CUDA-Agent]] - CUDA kernel optimization via RL
 - [[Kernel-Mafia]] - HAN Lab kernel agents
 - [[AKO]] - Agentic Kernel Optimization
+- [[RSInfer]] - Agent-driven RSI LLM serving engine with microkernel hot-reload & TLA+ epoch transactions
 
 ## Concept
 

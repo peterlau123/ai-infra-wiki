@@ -1,7 +1,7 @@
 ---
 tags: [type/moc, domain/infra]
 created: 2026-07-04
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 # 🏗️ AI Infra
@@ -34,7 +34,7 @@ graph TD
   E --> E2["⬜ 光互连 / OCS / CPO"]
 
   F --> F1["✅ Skills · Workflow · Agentic RL"]
-  F --> F2["⬜ RSI"]
+  F --> F2["🟡 RSI (论文层)"]
 ```
 
 图例：✅ 已有笔记 · 🟡 部分 / 论文层已有 · ⬜ 待补 · 📄 论文索引
@@ -117,7 +117,7 @@ Skills 体系、Agent 机制、Agentic RL 与 RSI（Recursive Self-Improvement�
 | 工作流 | [[Agent-Workflow-Survey]] — Agent Workflow 综述 | ✅ |
 | 机制 | → [[Agent-Mechanisms/MOC]] — Subagent / Teams / Dynamic Workflow / Kanban | ✅ |
 | Agentic RL | → [[Papers-Agentic-RL-MOC]]（CUDA-Agent / Kernel-Mafia / AKO） | ✅ |
-| RSI | 递归自我改进（RSI）机制与工程实践 | ⬜ 待补 |
+| RSI | [[RSInfer]] — 递归自我改进（RSI）可热更新推理基础设施 | 🟡 论文层 |
 
 ## 附录
 

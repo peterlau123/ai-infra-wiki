@@ -31,6 +31,9 @@ Prefill-Decode 分离推理优化论文索引。
 ### AIConfigurator
 - [[AIConfigurator]] - 数据驱动的推理配置搜索（PerfDatabase + Pareto，聚合式 vs 分离式对比，+101.6% 吞吐）
 
+### RSInfer
+- [[RSInfer]] - 面向 Agent 驱动 RSI 的可热更新推理引擎（微内核状态/逻辑解耦、类型化 GPU 绑定、TLA+ Epoch 2PC，1–2s 热更新）
+
 ### TeriInfer
 - [[TeriInfer]] - Tiered inference architecture
 
