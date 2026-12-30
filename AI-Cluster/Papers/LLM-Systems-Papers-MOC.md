@@ -27,6 +27,7 @@ graph LR
 
   M --> M1["🐋 DeepSeek<br/>V2/V3 · R1 · VL"]
   M --> M2["🐧 Qwen<br/>2.5-VL · Qwen3-VL"]
+  M --> M3["🌙 Kimi<br/>K3.1-Pro"]
 
   E --> E1["⏱️ Benchmarking<br/>SLO · Goodput"]
   E --> E2["📈 Roofline<br/>带宽建模"]
@@ -65,6 +66,9 @@ graph LR
 
 ### 🦉 MiniMax Series
 - [[Papers-Models-MiniMax-MOC]] — M3 模型结构与 MSA 稀疏注意力
+
+### 🌙 Kimi Series
+- [[Papers-Models-Kimi-MOC]] — K3.1-Pro 模型结构与推理优化（KDA + Gated DSA + Stable LatentMoE + AttnRes）
 
 ## 📈 Performance Engineering
 
